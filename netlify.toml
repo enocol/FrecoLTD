@@ -8,11 +8,12 @@
   # Vite 5 requires Node 18+; pin a current LTS for reproducible builds.
   NODE_VERSION = "20"
   # Non-secret config values (an API version, an environment name, a public
-  # webhook URL) legitimately appear in the source and in .env.example, which
-  # Netlify's secrets scanner would otherwise flag. The real credentials
+  # webhook URL, the shop's support email and the email sender name)
+  # legitimately appear in the source and in .env.example, which Netlify's
+  # secrets scanner would otherwise flag. The real credentials
   # (SQUARE_ACCESS_TOKEN, SQUARE_WEBHOOK_SIGNATURE_KEY, RESEND_API_KEY) are
   # deliberately NOT listed here, so they remain scanned and protected.
-  SECRETS_SCAN_OMIT_KEYS = "SQUARE_VERSION,SQUARE_ENVIRONMENT,SQUARE_WEBHOOK_URL"
+  SECRETS_SCAN_OMIT_KEYS = "SQUARE_VERSION,SQUARE_ENVIRONMENT,SQUARE_WEBHOOK_URL,ORDER_EMAIL_FROM,ORDER_NOTIFICATION_EMAIL"
 
 # Serverless functions (Square Checkout). Served at /.netlify/functions/<name>.
 # Require the SQUARE_ACCESS_TOKEN / SQUARE_LOCATION_ID env vars set in the Netlify UI.
