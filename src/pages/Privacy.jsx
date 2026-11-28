@@ -29,7 +29,7 @@ export default function Privacy() {
         </li>
         <li>
           <strong>Payment data</strong> — card payments are handled by our
-          payment processor (Stripe). We <strong>do not</strong> see or store
+          payment processor (Square). We <strong>do not</strong> see or store
           your full card number; we may receive limited details such as the card
           type and last four digits to identify your order.
         </li>
@@ -63,10 +63,10 @@ export default function Privacy() {
       <p>We share personal data only as needed to run the business, including:</p>
       <ul>
         <li>
-          <strong>Stripe</strong>, to process payments — see Stripe’s privacy
+          <strong>Square</strong>, to process payments — see Square’s privacy
           policy at{' '}
-          <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">
-            stripe.com/privacy
+          <a href="https://squareup.com/gb/en/legal/general/privacy" target="_blank" rel="noopener noreferrer">
+            squareup.com/gb/en/legal/general/privacy
           </a>
           .
         </li>

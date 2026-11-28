@@ -3,22 +3,20 @@ import { Link, useSearchParams, Navigate } from 'react-router-dom'
 import { useCart } from '../context/CartContext.jsx'
 import { formatPrice, COLLECTION_POINT } from '../utils/format.js'
 
-// Stripe returns money in minor units (pence).
+// Square returns money in minor units (pence).
 const money = (minor) => formatPrice((minor || 0) / 100)
 
 export default function OrderConfirmation() {
   const [params] = useSearchParams()
-  const sessionId = params.get('session_id')
+  const orderId = params.get('orderId') || params.get('order_id')
   const { clearCart } = useCart()
   const [view, setView] = useState({ status: 'loading' })
 
   useEffect(() => {
-    if (!sessionId) return
+    if (!orderId) return
     let active = true
     fetch(
-      `/.netlify/functions/get-checkout-session?session_id=${encodeURIComponent(
-        sessionId,
-      )}`,
+      `/.netlify/functions/get-order?order_id=${encodeURIComponent(orderId)}`,
     )
       .then(async (res) => {
         const data = await res.json().catch(() => ({}))
@@ -37,12 +35,12 @@ export default function OrderConfirmation() {
       active = false
     }
     // clearCart is intentionally omitted: it changes identity when the cart
-    // updates, and we only want this to run once per session id.
+    // updates, and we only want this to run once per order id.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sessionId])
+  }, [orderId])
 
-  // Reached directly, without coming back from Stripe.
-  if (!sessionId) return <Navigate to="/" replace />
+  // Reached directly, without coming back from Square.
+  if (!orderId) return <Navigate to="/" replace />
 
   if (view.status === 'loading') {
     return (

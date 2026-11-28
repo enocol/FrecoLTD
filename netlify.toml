@@ -8,8 +8,8 @@
   # Vite 5 requires Node 18+; pin a current LTS for reproducible builds.
   NODE_VERSION = "20"
 
-# Serverless functions (Stripe Checkout). Served at /.netlify/functions/<name>.
-# Requires the STRIPE_SECRET_KEY environment variable set in the Netlify UI.
+# Serverless functions (Square Checkout). Served at /.netlify/functions/<name>.
+# Require the SQUARE_ACCESS_TOKEN / SQUARE_LOCATION_ID env vars set in the Netlify UI.
 [functions]
   directory = "netlify/functions"
   node_bundler = "esbuild"

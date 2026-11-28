@@ -97,10 +97,10 @@ export default function Returns() {
 
       <h2>How refunds are paid</h2>
       <p>
-        Approved refunds are made to your original payment method. Once your
-        card payments are processed through Stripe, card refunds are returned to
-        the same card. Refunds are issued promptly on approval; your bank may
-        take a few extra days to show them.
+        Approved refunds are made to your original payment method. Card payments
+        are processed through Square, and card refunds are returned to the same
+        card. Refunds are issued promptly on approval; your bank may take a few
+        extra days to show them.
       </p>
 
       <h2>Warranty</h2>

@@ -31,7 +31,7 @@ export default function Checkout() {
     setLoading(true)
     setError('')
     try {
-      const res = await fetch('/.netlify/functions/create-checkout-session', {
+      const res = await fetch('/.netlify/functions/create-checkout', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -45,7 +45,7 @@ export default function Checkout() {
           data.error || 'Sorry, we couldn’t start the payment. Please try again.',
         )
       }
-      // Hand off to Stripe's secure hosted checkout.
+      // Hand off to Square's secure hosted checkout.
       window.location.href = data.url
     } catch (err) {
       setError(err.message)
@@ -145,7 +145,7 @@ export default function Checkout() {
             <h2 className="panel__title">Payment</h2>
             <p>
               Pay securely by card. When you continue, we’ll take you to{' '}
-              <strong>Stripe</strong> — our payment provider — to enter your card
+              <strong>Square</strong> — our payment provider — to enter your card
               details. Freco Limited never sees or stores your card number.
             </p>
             <p className="pay-brands" aria-label="Accepted cards">
@@ -188,10 +188,10 @@ export default function Checkout() {
             onClick={pay}
             disabled={loading}
           >
-            {loading ? 'Redirecting to Stripe…' : `Pay ${formatPrice(total)}`}
+            {loading ? 'Redirecting to Square…' : `Pay ${formatPrice(total)}`}
           </button>
           <p className="summary__secure">
-            🔒 Secure checkout powered by Stripe.
+            🔒 Secure checkout powered by Square.
           </p>
         </aside>
       </div>

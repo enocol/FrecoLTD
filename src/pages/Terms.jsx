@@ -64,8 +64,8 @@ export default function Terms() {
 
       <h2>6. Payment</h2>
       <p>
-        Card payments are processed securely by our payment provider, Stripe.
-        Your card details are handled by Stripe and are not stored on our
+        Card payments are processed securely by our payment provider, Square.
+        Your card details are handled by Square and are not stored on our
         servers. We may cancel an order where payment is declined or where we
         suspect fraud.
       </p>

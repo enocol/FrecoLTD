@@ -1,7 +1,7 @@
 // Shared formatting / pricing helpers.
 
 // Trading currency. Shown explicitly (not just the symbol) so customers and
-// Stripe can see exactly what they're being charged in.
+// the payment provider can see exactly what they're being charged in.
 export const CURRENCY = { code: "GBP", symbol: "£" };
 
 // ---------------------------------------------------------------------------

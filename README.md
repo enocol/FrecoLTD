@@ -108,14 +108,20 @@ is the main image). Put the files in [`public/images/`](public/images/) — see 
 [README](public/images/README.md). Products without an image show a generated
 placeholder.
 
-## ⚠️ About payments (important)
+## Payments
 
-This is a **demo / coursework build with no backend**, so **no real payment is taken**
-and **no card data is sent anywhere** — the form only validates input locally and then
-shows a confirmation. A test card number (`4242 4242 4242 4242`) is provided.
+Checkout is handled by **Square's hosted Checkout** (Payment Links) through Netlify
+serverless functions in [`netlify/functions`](netlify/functions):
 
-**Never collect real card numbers in a front-end-only app.** For a live store you must
-process payments through a PCI-compliant gateway (e.g. **Stripe**, **PayPal**, or
-**Worldpay**), which handles the card data on their servers and returns a token to your
-backend. The next step for this project would be to add a small backend that creates a
-payment intent with such a provider.
+- `create-checkout.cjs` — rebuilds prices from `products.json` on the server and
+  creates a Square payment link; the browser only ever sends product IDs + quantities,
+  so amounts can't be tampered with.
+- `get-order.cjs` — fetches the paid order for the confirmation receipt.
+- `square-webhook.cjs` — verifies Square's signature and emails order notifications
+  (via Resend) to the shop and the customer.
+
+Card data never touches the site — customers pay on Square's hosted page.
+
+Set the required environment variables (see [`.env.example`](.env.example)) in the
+Netlify UI. For local testing run `npx netlify dev` — plain `npm run dev` does not run
+the serverless functions, so checkout will not work.
