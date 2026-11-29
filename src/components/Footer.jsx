@@ -41,6 +41,7 @@ export default function Footer() {
           </div>
           <div>
             <h4>Help</h4>
+            <Link to="/about">About us</Link>
             <Link to="/delivery">Shipping &amp; delivery</Link>
             <Link to="/returns">Returns &amp; refunds</Link>
             <Link to="/warranty">Warranty</Link>

@@ -1,18 +1,15 @@
-import { createContext, useContext, useEffect, useMemo, useReducer } from 'react'
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useMemo,
+  useReducer,
+  useRef,
+} from 'react'
 
 const CartContext = createContext(null)
 
 const STORAGE_KEY = 'freco-cart'
-
-function loadInitialState() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY)
-    if (raw) return { items: JSON.parse(raw) }
-  } catch {
-    // ignore corrupt / unavailable storage
-  }
-  return { items: [] }
-}
 
 function cartReducer(state, action) {
   switch (action.type) {
@@ -55,15 +52,42 @@ function cartReducer(state, action) {
       return { items: state.items.filter((i) => i.id !== action.id) }
     case 'CLEAR':
       return { items: [] }
+    case 'REPLACE':
+      return { items: Array.isArray(action.items) ? action.items : [] }
     default:
       return state
   }
 }
 
 export function CartProvider({ children }) {
-  const [state, dispatch] = useReducer(cartReducer, undefined, loadInitialState)
+  // Start empty so the pre-rendered (server) HTML and the first client render
+  // match — this keeps hydration clean. The saved cart is loaded after mount.
+  const [state, dispatch] = useReducer(cartReducer, { items: [] })
+  const hydrated = useRef(false)
 
+  // Load the persisted cart once, after mount (declared before the persist
+  // effect so it runs first on the initial commit).
   useEffect(() => {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY)
+      if (raw) {
+        const items = JSON.parse(raw)
+        if (Array.isArray(items) && items.length) {
+          dispatch({ type: 'REPLACE', items })
+        }
+      }
+    } catch {
+      // ignore corrupt / unavailable storage
+    }
+  }, [])
+
+  // Persist on change, but skip the initial (pre-hydration) commit so we don't
+  // overwrite the saved cart with the empty starting state.
+  useEffect(() => {
+    if (!hydrated.current) {
+      hydrated.current = true
+      return
+    }
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state.items))
     } catch {

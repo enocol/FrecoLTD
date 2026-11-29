@@ -5,6 +5,7 @@ import { useCart } from '../context/CartContext.jsx'
 const LINKS = [
   { to: '/', label: 'Home', end: true },
   { to: '/shop', label: 'Shop' },
+  { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
 ]
 
