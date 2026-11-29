@@ -1644,6 +1644,18 @@ select.input {
   color: var(--red);
 }
 
+/* Buttons placed inside a legal/prose block keep their own button styling,
+   not the prose link colour/underline (which would hide white-on-red text). */
+.legal a.btn {
+  text-decoration: none;
+}
+.legal a.btn--primary {
+  color: #fff;
+}
+.legal a.btn--ghost {
+  color: var(--ink);
+}
+
 /* =================================================================
    Responsive breakpoints
    ================================================================= */
