@@ -1899,7 +1899,7 @@ textarea.input {
   z-index: 100;
   left: 16px;
   right: 16px;
-  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  bottom: calc(88px + env(safe-area-inset-bottom, 0px));
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -2942,5 +2942,49 @@ textarea.input {
   }
   .gallery__main.is-zooming .gallery__zoom-hint {
     opacity: 0;
+  }
+}
+
+/* ---- floating WhatsApp button ---- */
+.wa-fab {
+  position: fixed;
+  right: 18px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 95;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.wa-fab:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+}
+.wa-fab:active {
+  transform: translateY(0) scale(0.98);
+}
+.wa-fab svg {
+  width: 34px;
+  height: 34px;
+  display: block;
+}
+@media (min-width: 560px) {
+  .wa-fab {
+    width: 60px;
+    height: 60px;
+  }
+  .wa-fab svg {
+    width: 36px;
+    height: 36px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wa-fab {
+    transition: none;
   }
 }
