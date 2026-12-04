@@ -22,14 +22,20 @@ export default function Footer() {
             </span>
           </div>
           <p className="footer__tagline">
-            Quality car engines, gearboxes, parts and alloy wheels — delivered
+            Imported JDM engines and transmissions, inspected, tested and shipped
             across the UK.
           </p>
+
+          <p className="footer__label">Phone</p>
           <p className="footer__contact">
             <a href={BUSINESS.phoneHref}>{BUSINESS.phone}</a>
-            <br />
+          </p>
+          <p className="footer__label">Email</p>
+          <p className="footer__contact">
             <a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a>
           </p>
+          <p className="footer__label">Registered office</p>
+          <p className="footer__contact">{BUSINESS.registeredOffice}</p>
         </div>
 
         <div className="footer__cols">
@@ -37,7 +43,7 @@ export default function Footer() {
             <h4>Shop</h4>
             <Link to="/shop">All products</Link>
             <Link to="/shop?category=Engines">Engines</Link>
-            <Link to="/shop?category=Alloy%20Wheels">Alloy wheels</Link>
+            <Link to="/shop?category=Transmissions">Transmissions</Link>
           </div>
           <div>
             <h4>Help</h4>

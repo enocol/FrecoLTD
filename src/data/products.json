@@ -1,884 +1,1366 @@
 [
   {
-    "id": "eng-001",
-    "name": "CAN AM OUTLANDER RENEGADE 1000 16-23 XT XXC XMR EFI DPS XTP ENGINE MOTOR REBUILT",
+    "id": "c822595",
+    "name": "Used Subaru Legacy GT Replacement JDM 2.0L Dual-Avcs EJ20X Twinscroll Engine",
     "category": "Engines",
-    "brand": "Outlander 1000 16-23 powerplant",
-    "price": 2499.99,
-    "oldPrice": 2899.99,
-    "stock": 6,
-    "rating": 4.8,
-    "sku": "FRC-ENG-2TDI",
+    "brand": "Subaru",
+    "price": 1195,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "C822595",
     "featured": true,
     "images": [
-      "/images/cam1.jpeg",
-      "/images/cam2.jpeg",
-      "/images/cam3.jpeg",
-      "/images/cam4.jpeg"
+      "/images/c822595.jpg",
+      "/images/c822595-2.jpg",
+      "/images/c822595-3.jpg",
+      "/images/c822595-4.jpg",
+      "/images/c822595-5.jpg",
+      "/images/c822595-6.jpg",
+      "/images/c822595-7.jpg"
     ],
-    "shortDescription": "Freshly rebuilt Can-Am Outlander 1000 16-23 powerplant- also fits Renegade 1000 16-23.",
-    "description": "Premium-quality reconditioned engine motor for compatible Can-Am Outlander and Renegade 1000 models (2016–2023).\nProfessionally rebuilt to restore reliable performance, power and durability.\nThoroughly cleaned and refurbished, giving the engine an excellent, like-new appearance.\nAn ideal replacement for a worn, damaged or faulty original engine.\nDesigned to deliver dependable performance for demanding off-road adventures.\nPlease confirm your model, engine specification and compatibility before purchasing..",
+    "shortDescription": "Imported JDM 2.0L EJ20X twin-scroll Dual-AVCS engine for the Subaru Legacy GT.",
+    "description": "Used JDM Subaru EJ20X 2.0L twin-scroll turbocharged engine with Dual-AVCS, imported for the Legacy GT.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
     "specs": {
-      "Fuel": "Petrol",
-      "Displacement": "1968 cc",
-      "Cylinders": "4 inline",
-      "Power": "148 bhp",
-      "Condition": "Reconditioned",
-      "Warranty": "12 months"
+      "Make": "Subaru",
+      "Engine code": "EJ20X",
+      "Displacement": "2.0L DOHC",
+      "Aspiration": "Twin-scroll turbo, Dual-AVCS",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
     }
   },
   {
-    "id": "eng-002",
-    "name": "CAN AM OUTLANDER 650 06-09 ENGINE MOTOR REBUILT - 6 MONTH WARRANTY",
+    "id": "jdm-8811",
+    "name": "Nissan MR20DE Qashqai Replacement JDM 2.0L DOHC Sentra 2007-2012 Used Engine",
     "category": "Engines",
-    "brand": "OUTLANDER 650 06-09 powerplant",
-    "price": 1799,
+    "brand": "Nissan",
+    "price": 750,
+    "oldPrice": 895,
+    "stock": 3,
+    "rating": 0,
+    "sku": "JDM-8811",
+    "featured": false,
+    "images": [
+      "/images/jdm-8811.jpg"
+    ],
+    "shortDescription": "JDM 2.0L MR20DE DOHC engine fitting the Nissan Qashqai and Sentra 2007-2012.",
+    "description": "Used JDM Nissan MR20DE 2.0L DOHC engine, a direct replacement for the Qashqai and Sentra (2007-2012).\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Nissan",
+      "Engine code": "MR20DE",
+      "Displacement": "2.0L DOHC",
+      "Fitment": "Qashqai, Sentra 2007-2012",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8728",
+    "name": "Used JDM Infiniti M35H / Nissan Fuga Hybrid 2011+ VQ35H Replacement V6 Hybrid Engine & Transmission Swap",
+    "category": "Engines",
+    "brand": "Infiniti",
+    "price": 1295,
     "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "JDM-8728",
+    "featured": true,
+    "images": [
+      "/images/jdm-8728.jpg"
+    ],
+    "shortDescription": "JDM VQ35H 3.5L V6 hybrid engine and transmission swap for the Infiniti M35H / Nissan Fuga Hybrid.",
+    "description": "Used JDM Nissan/Infiniti VQ35H 3.5L V6 hybrid engine supplied as a complete engine and transmission swap for the M35H / Fuga Hybrid (2011+).\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Infiniti / Nissan",
+      "Engine code": "VQ35H",
+      "Displacement": "3.5L V6 hybrid",
+      "Fitment": "M35H, Fuga Hybrid 2011+",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8329",
+    "name": "Used Subaru EJ20X Twin Scroll DOHC 2.0L Legacy GT 2008+ Dual-Avcs Engine",
+    "category": "Engines",
+    "brand": "Subaru",
+    "price": 1195,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-8329",
+    "featured": false,
+    "images": [
+      "/images/jdm-8329.jpg"
+    ],
+    "shortDescription": "JDM 2.0L EJ20X twin-scroll DOHC Dual-AVCS engine for the Legacy GT (2008+).",
+    "description": "Used JDM Subaru EJ20X 2.0L twin-scroll DOHC engine with Dual-AVCS for the Legacy GT (2008 onwards).\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Engine code": "EJ20X",
+      "Displacement": "2.0L DOHC",
+      "Aspiration": "Twin-scroll turbo, Dual-AVCS",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8250",
+    "name": "Used JDM FB20A Hybrid Impreza XV, Crosstrek 2014+ Dual-Avcs 2.0L Engine",
+    "category": "Engines",
+    "brand": "Subaru",
+    "price": 1499,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "JDM-8250",
+    "featured": true,
+    "images": [
+      "/images/jdm-8250.jpg"
+    ],
+    "shortDescription": "JDM 2.0L FB20A Dual-AVCS hybrid engine for the Impreza XV / Crosstrek (2014+).",
+    "description": "Used JDM Subaru FB20A 2.0L Dual-AVCS hybrid engine for the Impreza XV and Crosstrek (2014 onwards).\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Engine code": "FB20A",
+      "Displacement": "2.0L DOHC",
+      "Aspiration": "Dual-AVCS hybrid",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8233",
+    "name": "Used JDM Toyota Highlander / Lexus RX300 Replacement 1MZ 3.0L VVT-i V6 Engine",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1350,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-8233",
+    "featured": true,
+    "images": [
+      "/images/jdm-8233.jpg",
+      "/images/jdm-8233-2.jpg",
+      "/images/jdm-8233-3.jpg",
+      "/images/jdm-8233-4.jpg",
+      "/images/jdm-8233-5.jpg",
+      "/images/jdm-8233-6.jpg",
+      "/images/jdm-8233-7.jpg"
+    ],
+    "shortDescription": "JDM 3.0L 1MZ VVT-i V6 engine for the Toyota Highlander and Lexus RX300.",
+    "description": "Used JDM Toyota 1MZ 3.0L VVT-i V6 engine, a replacement for the Highlander and Lexus RX300.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota / Lexus",
+      "Engine code": "1MZ-FE",
+      "Displacement": "3.0L V6 VVT-i",
+      "Fitment": "Highlander, RX300",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "c876453",
+    "name": "EJ20X 2008+ Replacement DOHC 2.0L Legacy GT Twinscroll & Dual Avcs Replacement Engine",
+    "category": "Engines",
+    "brand": "Subaru",
+    "price": 1195,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "C876453",
+    "featured": false,
+    "images": [
+      "/images/c876453.jpg",
+      "/images/c876453-2.jpg",
+      "/images/c876453-3.jpg",
+      "/images/c876453-4.jpg",
+      "/images/c876453-5.jpg",
+      "/images/c876453-6.jpg",
+      "/images/c876453-7.jpg"
+    ],
+    "shortDescription": "JDM 2.0L EJ20X twin-scroll DOHC Dual-AVCS replacement engine for the Legacy GT (2008+).",
+    "description": "Used JDM Subaru EJ20X 2.0L twin-scroll DOHC engine with Dual-AVCS, a replacement for the Legacy GT (2008+).\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Engine code": "EJ20X",
+      "Displacement": "2.0L DOHC",
+      "Aspiration": "Twin-scroll turbo, Dual-AVCS",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "c987789",
+    "name": "Twinscroll Turbocharged JDM Subaru Legacy 2.0L GT Dual-Avcs EJ20X DOHC Engine",
+    "category": "Engines",
+    "brand": "Subaru",
+    "price": 1195,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "C987789",
+    "featured": false,
+    "images": [
+      "/images/c987789.jpg",
+      "/images/c987789-2.jpg",
+      "/images/c987789-3.jpg",
+      "/images/c987789-4.jpg",
+      "/images/c987789-5.jpg",
+      "/images/c987789-6.jpg",
+      "/images/c987789-7.jpg"
+    ],
+    "shortDescription": "JDM 2.0L EJ20X twin-scroll turbocharged DOHC Dual-AVCS engine for the Legacy GT.",
+    "description": "Used JDM Subaru EJ20X 2.0L twin-scroll turbocharged DOHC engine with Dual-AVCS for the Legacy GT.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Engine code": "EJ20X",
+      "Displacement": "2.0L DOHC",
+      "Aspiration": "Twin-scroll turbo, Dual-AVCS",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-7116",
+    "name": "Used JDM Honda 1.8 DOHC Integra 1994-1995 4-Speed Automatic Transmission",
+    "category": "Transmissions",
+    "brand": "Honda",
+    "price": 495,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-7116",
+    "featured": false,
+    "images": [
+      "/images/jdm-7116.jpg",
+      "/images/jdm-7116-2.jpg",
+      "/images/jdm-7116-3.jpg",
+      "/images/jdm-7116-4.jpg",
+      "/images/jdm-7116-5.jpg",
+      "/images/jdm-7116-6.jpg",
+      "/images/jdm-7116-7.jpg"
+    ],
+    "shortDescription": "JDM 1.8L DOHC 4-speed automatic transmission for the Honda Integra (1994-1995).",
+    "description": "Used JDM Honda 1.8L DOHC 4-speed automatic transmission for the Integra (1994-1995).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Honda",
+      "Type": "4-speed automatic",
+      "Displacement": "1.8L DOHC",
+      "Fitment": "Integra 1994-1995",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-6870",
+    "name": "Used JDM Honda Civic 2006-2011 MXWA 1.8L Automatic Transmission",
+    "category": "Transmissions",
+    "brand": "Honda",
+    "price": 395,
+    "oldPrice": 450,
     "stock": 4,
-    "rating": 4.6,
-    "sku": "FRC-ENG-16P",
-    "featured": true,
-    "images": [
-      "/images/two1.jpeg",
-      "/images/two2.jpeg",
-      "/images/two3.jpeg",
-      "/images/two4.jpeg"
-    ],
-    "shortDescription": "Freshly rebuilt Can-Am Outlander 650 powerplant- also fits Renegade 650.",
-    "description": "The Can-Am Outlander 650 (2006–2009) Rebuilt Engine Motor is a replacement engine suitable for compatible Can-Am Outlander 650 ATV models.\n- Professionally rebuilt to restore engine performance and reliability.\n- Ideal for replacing a worn, damaged or faulty original engine.\n- Designed for compatible 650cc Can-Am Outlander models from 2006–2009.\n- A cost-effective alternative to purchasing a brand-new engine.",
-    "specs": {
-      "Fuel": "Petrol",
-      "Displacement": "580 cc",
-      "Cylinders": "2 inline",
-      "Power": "50 bhp",
-      "Condition": "Used - Tested",
-      "Warranty": "6 months"
-    }
-  },
-  {
-    "id": "eng-003",
-    "name": "HONDA RINCON 650 03-05 ENGINE MOTOR REBUILT - 6 MONTH WARRANTY",
-    "category": "Engines",
-    "brand": "HONDA RINCON 650 03-05 powerplant",
-    "price": 3899.5,
-    "oldPrice": 4250,
-    "stock": 2,
-    "rating": 4.9,
-    "sku": "FRC-ENG-30V6",
-    "featured": false,
-    "images": [
-      "/images/three1.jpeg",
-      "/images/three2.jpeg",
-      "/images/three3.jpeg",
-      "/images/three4.jpeg"
-    ],
-    "shortDescription": "HONDA RINCON 650 03-05 ENGINE MOTOR REBUILT - 6 MONTH WARRANTY.",
-    "description": "The Honda Rincon 650 (2003–2005) Rebuilt Engine Motor is a replacement engine designed for compatible Honda Rincon ATV models.\n- Professionally rebuilt to restore engine performance and reliability.\n- Ideal for replacing a worn, damaged or faulty original engine.\n- Designed for Honda Rincon 650 models manufactured between 2003 and 2005.\n- Supplied with a 6-month warranty for added peace of mind.\nPlease confirm model compatibility and warranty conditions before purchase.",
-    "specs": {
-      "Fuel": "Petrol",
-      "Displacement": "650 cc",
-      "Cylinders": "2 inline",
-      "Power": "55 bhp",
-      "Condition": "Reconditioned",
-      "Warranty": "12 months"
-    }
-  },
-  {
-    "id": "prt-001",
-    "name": "POLARIS RZR XP TURBO 16 ENGINE MOTOR REBUILT - 3 MONTH WARRANTY",
-    "category": "Engine Parts",
-    "brand": "POLARIS RZR XP TURBO 16 powerplant",
-    "price": 429.99,
-    "oldPrice": 499.99,
-    "stock": 15,
-    "rating": 4.7,
-    "sku": "FRC-PRT-TURBO",
-    "featured": true,
-    "images": [
-      "/images/four1.jpeg",
-      "/images/four2.jpeg",
-      "/images/four3.jpeg",
-      "/images/four4.jpeg"
-    ],
-    "shortDescription": "POLARIS RZR XP TURBO 16 ENGINE MOTOR REBUILT - 3 MONTH WARRANTY.",
-    "description": "The Polaris RZR XP Turbo 2016 Rebuilt Engine Motor is a replacement engine designed for compatible 2016 Polaris RZR XP Turbo models.\n- Professionally rebuilt to restore engine performance and reliability.\n- Ideal for replacing a worn, damaged or faulty original engine.\n- Designed for dependable performance and long-lasting operation.\n- A cost-effective alternative to purchasing a brand-new engine.\nPlease confirm compatibility and included components before purchase.",
-    "specs": {
-      "Type": "Variable geometry",
-      "Fitment": "Direct replacement",
-      "Includes": "Gasket kit",
-      "Condition": "New",
-      "Warranty": "24 months"
-    }
-  },
-  {
-    "id": "prt-002",
-    "name": "POLARIS SPORTSMAN 600 03-05 ENGINE MOTOR REBUILT - 6 MONTH WARRANTY",
-    "category": "Engine Parts",
-    "brand": "POLARIS SPORTSMAN 600 03-05 powerplant",
-    "price": 289,
-    "oldPrice": null,
-    "stock": 22,
-    "rating": 4.5,
-    "sku": "FRC-PRT-PIST4",
-    "featured": false,
-    "images": [
-      "/images/five1.jpeg",
-      "/images/five2.jpeg",
-      "/images/five3.jpeg",
-      "/images/five4.jpeg"
-    ],
-    "shortDescription": "POLARIS SPORTSMAN 600 03-05 ENGINE MOTOR REBUILT",
-    "description": "The Polaris Sportsman 600 (2003–2005) Rebuilt Engine Motor is a replacement engine designed for compatible Polaris Sportsman 600 ATV models.\n- Professionally rebuilt to restore engine performance and reliability.\n- Ideal for replacing a worn, damaged or faulty original engine.\n- Designed for Polaris Sportsman 600 models from 2003 to 2005.\n- Offers a cost-effective alternative to purchasing a brand-new engine.\nPlease confirm model compatibility and included components before purchase.",
-    "specs": {
-      "Quantity": "4 pistons",
-      "Material": "Forged aluminium",
-      "Includes": "Rings & pins",
-      "Condition": "New",
-      "Warranty": "12 months"
-    }
-  },
-  {
-    "id": "prt-003",
-    "name": "POLARIS RANGER 570 16-18 REBUILT TRANSMISSION 1333469",
-    "category": "Engine Parts",
-    "brand": "POLARIS RANGER 570 16-18 powerplant",
-    "price": 118.5,
-    "oldPrice": 139.99,
-    "stock": 40,
-    "rating": 4.8,
-    "sku": "FRC-PRT-TBWP",
-    "featured": true,
-    "images": [
-      "/images/polaris_570_1.png",
-      "/images/polaris_570_2.png"
-    ],
-    "shortDescription": "POLARIS RANGER 570 16-18 REBUILT TRANSMISSION 1333469.",
-    "description": "The Polaris Ranger 570 (2016–2018) Rebuilt Transmission – Part Number 1333469 is a replacement transmission designed for compatible Polaris Ranger 570 models.\n- Professionally rebuilt to restore smooth and reliable transmission performance.\n- Ideal for replacing a worn, damaged or faulty original transmission.\n- Manufactured to meet the fitment requirements of compatible Polaris Ranger models.\n- A cost-effective alternative to purchasing a brand-new transmission.\nPlease confirm vehicle compatibility, included components and warranty details before purchase.",
-    "specs": {
-      "Includes": "Belt, pump, pulleys",
-      "Fitment": "OE specification",
-      "Condition": "Reconditioned",
-      "Warranty": "24 months"
-    }
-  },
-  {
-    "id": "prt-004",
-    "name": "POLARIS RANGER 900 16 CREW REBUILT TRANSMISSION 1333464",
-    "category": "Engine Parts",
-    "brand": "POLARIS RANGER 900 16 CREW powerplant",
-    "price": 74.99,
-    "oldPrice": null,
-    "stock": 35,
-    "rating": 4.6,
-    "sku": "FRC-PRT-HGSET",
-    "featured": false,
-    "images": [
-      "/images/polaris_gear1.png",
-      "/images/polaris_gear2.png"
-    ],
-    "shortDescription": "POLARIS RANGER 900 16 CREW REBUILT TRANSMISSION 1333464.",
-    "description": "The Polaris Ranger 900 Crew (2016) Rebuilt Transmission – Part Number 1333464 is a replacement transmission designed for compatible Polaris Ranger 900 Crew models.\n- Professionally rebuilt to restore smooth and reliable transmission performance.\n- Ideal for replacing a worn, damaged or faulty original transmission.\n- Designed to meet the fitment requirements of compatible 2016 Polaris Ranger 900 Crew vehicles.\n- A cost-effective alternative to purchasing a brand-new transmission.\nPlease confirm vehicle compatibility, included components and warranty details before purchase.",
-    "specs": {
-      "Type": "Multi-layer steel",
-      "Includes": "Full seal set",
-      "Condition": "Reconditioned",
-      "Warranty": "12 months"
-    }
-  },
-  {
-    "id": "prt-005",
-    "name": "Mercedes-Benz GL 500 oil pump assembly",
-    "category": "Engine Parts",
-    "brand": "Mercedes-Benz GL 500",
-    "price": 96.4,
-    "oldPrice": null,
-    "stock": 18,
-    "rating": 4.4,
-    "sku": "FRC-PRT-OILP",
-    "featured": false,
-    "images": [
-      "/images/pumb1.png",
-      "/images/pumb2.png"
-    ],
-    "shortDescription": "Mercedes-Benz GL 500 oil pump assembly.",
-    "description": "The Mercedes-Benz GL 500 Oil Pump Assembly is a replacement component designed for compatible Mercedes-Benz GL 500 models.\n- Professionally manufactured to restore proper oil circulation and engine lubrication.\n- Ideal for replacing a worn, damaged or faulty original oil pump assembly.\n- Designed to meet the fitment requirements of compatible Mercedes-Benz GL 500 vehicles.\n- A cost-effective alternative to purchasing a brand-new oil pump assembly.\nPlease confirm vehicle compatibility and included components before purchase.",
-    "specs": {
-      "Type": "High-flow",
-      "Fitment": "Direct replacement",
-      "Condition": "Reconditioned",
-      "Warranty": "12 months"
-    }
-  },
-  {
-    "id": "whl-001",
-    "name": "18\" Alloy Wheel Set (4) — Graphite",
-    "category": "Alloy Wheels",
-    "brand": "OZ Racing",
-    "price": 849.99,
-    "oldPrice": 999.99,
-    "stock": 10,
-    "rating": 4.9,
-    "sku": "FRC-WHL-18GRA",
-    "featured": true,
-    "images": [
-      "/images/wheel_18_1.png",
-      "/images/wheel_18_2.png",
-      "/images/wheel_18_3.png",
-      "/images/wheel_18_4.png"
-    ],
-    "shortDescription": "Set of four 18-inch graphite alloy wheels.",
-    "description": "A striking set of four 18-inch cast alloy wheels finished in graphite grey. Lightweight design reduces unsprung mass for sharper handling. Supplied with centre caps and fitting kit.",
-    "specs": {
-      "Diameter": "18 inch",
-      "Width": "8J",
-      "PCD": "5x112",
-      "Finish": "Graphite grey",
-      "Quantity": "4 wheels",
-      "Condition": "New"
-    }
-  },
-  {
-    "id": "whl-002",
-    "name": "19\" Alloy Wheel Set (4) — Diamond Cut",
-    "category": "Alloy Wheels",
-    "brand": "BBS",
-    "price": 1199,
-    "oldPrice": null,
-    "stock": 5,
-    "rating": 5,
-    "sku": "FRC-WHL-19DC",
-    "featured": true,
-    "image": "/images/alloy_19.png",
-    "shortDescription": "Premium 19-inch diamond-cut alloy wheels.",
-    "description": "Premium set of four 19-inch diamond-cut alloy wheels with a mirror-polished face and contrasting painted pockets. The ultimate upgrade for a sporting saloon or coupe.",
-    "specs": {
-      "Diameter": "19 inch",
-      "Width": "8.5J",
-      "PCD": "5x120",
-      "Finish": "Diamond cut",
-      "Quantity": "4 wheels",
-      "Condition": "New"
-    }
-  },
-  {
-    "id": "whl-003",
-    "name": "17\" Alloy Wheel Set (4) — Gloss Black",
-    "category": "Alloy Wheels",
-    "brand": "Team Dynamics",
-    "price": 579.99,
-    "oldPrice": 649.99,
-    "stock": 14,
-    "rating": 4.7,
-    "sku": "FRC-WHL-17BLK",
-    "featured": false,
-    "image": "/images/alloy_17.png",
-    "shortDescription": "Classic multi-spoke 17-inch gloss black alloys.",
-    "description": "Timeless multi-spoke design in a hard-wearing gloss black finish. A versatile 17-inch fitment that suits a wide range of hatchbacks and saloons. Centre caps included.",
-    "specs": {
-      "Diameter": "17 inch",
-      "Width": "7.5J",
-      "PCD": "5x100",
-      "Finish": "Gloss black",
-      "Quantity": "4 wheels",
-      "Condition": "New"
-    }
-  },
-  {
-    "id": "car-001",
-    "name": "Mercedes-Benz ML 450 A/C Compressor – Used Genuine Part",
-    "category": "Car Parts",
-    "brand": "Mercedes-Benz ML 450",
-    "price": 134.95,
-    "oldPrice": 159.95,
-    "stock": 28,
-    "rating": 4.8,
-    "sku": "FRC-CAR-BRK",
-    "featured": true,
-    "images": [
-      "/images/compressor1.png",
-      "/images/compressor2.png",
-      "/images/compressor3.png",
-      "/images/compressor4.png"
-    ],
-    "shortDescription": ".",
-    "description": "Mercedes-Benz ML 450 A/C Compressor – Used Genuine Part. Genuine Mercedes-Benz ML 450 air conditioning compressor. Recently removed from a salvage Mercedes-Benz ML 450 vehicle. Used original OEM part, ideal for replacing a faulty or damaged A/C compressor. Sold in used condition, as removed from the donor vehicle. Please check the part number and compatibility with your vehicle before purchasing.",
-    "specs": {
-      "Includes": "Compressor only",
-      "Type": "Vented",
-      "Position": "Front",
-      "Condition": "Used - Genuine OEM",
-      "Warranty": "24 months"
-    }
-  },
-  {
-    "id": "car-002",
-    "name": "Full Service Filter Kit",
-    "category": "Car Parts",
-    "brand": "Bosch",
-    "price": 44.99,
-    "oldPrice": null,
-    "stock": 50,
-    "rating": 4.6,
-    "sku": "FRC-CAR-FILT",
-    "featured": false,
-    "image": "/images/filter_kit.png",
-    "shortDescription": "Oil, air, fuel and cabin filter service kit.",
-    "description": "A complete four-filter service kit containing oil, air, fuel and cabin pollen filters. Everything required for a routine service in a single convenient pack.",
-    "specs": {
-      "Includes": "4 filters",
-      "Fitment": "OE specification",
-      "Condition": "New",
-      "Warranty": "12 months"
-    }
-  },
-  {
-    "id": "car-003",
-    "name": "Heavy-Duty Clutch Kit with Release Bearing",
-    "category": "Car Parts",
-    "brand": "Toyota",
-    "price": 219,
-    "oldPrice": 259,
-    "stock": 12,
-    "rating": 4.7,
-    "sku": "FRC-CAR-CLU",
-    "featured": false,
-    "image": "/images/clutch_kit.png",
-    "shortDescription": "Three-piece clutch kit with release bearing.",
-    "description": "A three-piece heavy-duty clutch kit comprising clutch plate, pressure plate and release bearing. Uprated friction material handles higher torque for confident engagement.",
-    "specs": {
-      "Includes": "Plate, cover, bearing",
-      "Type": "Heavy duty",
-      "Condition": "New",
-      "Warranty": "24 months"
-    }
-  },
-  {
-    "id": "car-004",
-    "name": "2021 LED Headlight Upgrade Pair",
-    "category": "Car Parts",
-    "brand": "Mercedes-Benz ML 450",
-    "price": 350,
-    "oldPrice": null,
-    "stock": 33,
-    "rating": 4.5,
-    "sku": "FRC-CAR-LED",
-    "featured": false,
-    "image": "/images/head_lights.png",
-    "shortDescription": "Plug-and-play LED headlight conversion pair.",
-    "description": "Upgrade to crisp, bright LED lighting with this plug-and-play pair. Up to 200% more light than standard halogen bulbs for safer night-time driving.",
-    "specs": {
-      "Quantity": "2 bulbs",
-      "Colour": "6000K white",
-      "Fitment": "Plug and play",
-      "Condition": "New",
-      "Warranty": "12 months"
-    }
-  },
-  {
-    "id": "car-005",
-    "name": "Performance Exhaust System",
-    "category": "Car Parts",
-    "brand": "Milltek",
-    "price": 649,
-    "oldPrice": 729,
-    "stock": 7,
-    "rating": 4.9,
-    "sku": "FRC-CAR-EXH",
-    "featured": true,
-    "images": [
-      "/images/p_exh_1.png",
-      "/images/p_exh_2.png"
-    ],
-    "shortDescription": "Stainless cat-back performance exhaust system.",
-    "description": "A mandrel-bent stainless steel cat-back exhaust system that frees up power and delivers a deeper, sportier note. Supplied with all clamps, hangers and fitting hardware.",
-    "specs": {
-      "Material": "Stainless steel",
-      "Type": "Cat-back",
-      "Includes": "Fitting hardware",
-      "Condition": "New",
-      "Warranty": "Lifetime (corrosion)"
-    }
-  },
-  {
-    "id": "car-006",
-    "name": "Range Rover Sport 2016 Petrol Automatic Gearbox",
-    "category": "Car Parts",
-    "brand": "Land Rover",
-    "price": 1299,
-    "oldPrice": 1499,
-    "stock": 1,
     "rating": 0,
-    "sku": "FRC-CAR-GBX-006",
-    "featured": true,
-    "images": [
-      "/images/range_1.png",
-      "/images/range_2.png"
-    ],
-    "shortDescription": "Replacement automatic gearbox for compatible 2016 Range Rover Sport petrol models.",
-    "description": "Automatic transmission gearbox intended for compatible 2016 Range Rover Sport petrol vehicles. Ideal for replacing a faulty, damaged or worn transmission. Designed to restore smooth gear changes and dependable driving performance. Please confirm compatibility using the vehicle VIN, engine specification and gearbox part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Land Rover",
-      "Vehicle": "Range Rover Sport",
-      "Model Year": "2016",
-      "Fuel Type": "Petrol",
-      "Transmission": "Automatic",
-      "Gearbox Type": "8-speed automatic (verify variant)",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and gearbox code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  {
-    "id": "eng-004",
-    "name": "Toyota RAV4 2022 2.5L Petrol Hybrid Engine (Complete)",
-    "category": "Engines",
-    "brand": "Toyota",
-    "price": 2199,
-    "oldPrice": 2499,
-    "stock": 2,
-    "rating": 4.8,
-    "sku": "FRC-ENG-004",
-    "featured": true,
-    "images": [
-        "/images/toyota_rav4_hybrid_engine_1.webp",
-        "/images/toyota_rav4_hybrid_engine_2.webp",
-        "/images/toyota_rav4_hybrid_engine_3.webp",
-        "/images/toyota_rav4_hybrid_engine_4.webp"
-      ],
-    "shortDescription": "Replacement 2.5L petrol hybrid engine for compatible 2022 RAV4 models.",
-    "description": "Complete 2022 Toyota RAV4 2.5L petrol hybrid engine, suitable for compatible models. Ideal for replacing a faulty, damaged or worn unit and restoring reliable performance. Please confirm compatibility using the vehicle VIN, engine code and part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Toyota",
-      "Vehicle": "RAV4",
-      "Model Year": "2022",
-      "Fuel Type": "Petrol Hybrid",
-      "Displacement": "2.5L",
-      "Cylinders": "4 inline",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and engine code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  {
-    "id": "eng-005",
-    "name": "Toyota RAV4 2023 2.0L Petrol Engine (Complete)",
-    "category": "Engines",
-    "brand": "Toyota",
-    "price": 1999,
-    "oldPrice": null,
-    "stock": 3,
-    "rating": 4.6,
-    "sku": "FRC-ENG-005",
+    "sku": "JDM-6870",
     "featured": false,
     "images": [
-      "/images/eng-005-1.webp",
-      "/images/eng-005-2.webp",
-      "/images/eng-005-3.webp",
-      "/images/eng-005-4.webp"
+      "/images/jdm-6870.jpg"
     ],
-    "shortDescription": "Replacement 2.0L petrol engine for compatible 2023 RAV4 models.",
-    "description": "Complete 2023 Toyota RAV4 2.0L petrol engine, suitable for compatible models. Ideal for replacing a faulty, damaged or worn unit and restoring reliable performance. Please confirm compatibility using the vehicle VIN, engine code and part number before purchasing.",
+    "shortDescription": "JDM 1.8L MXWA automatic transmission for the Honda Civic (2006-2011).",
+    "description": "Used JDM Honda MXWA 1.8L automatic transmission for the Civic (2006-2011).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
     "specs": {
-      "Manufacturer": "Toyota",
-      "Vehicle": "RAV4",
-      "Model Year": "2023",
-      "Fuel Type": "Petrol",
-      "Displacement": "2.0L",
-      "Cylinders": "4 inline",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and engine code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  {
-    "id": "car-007",
-    "name": "Toyota RAV4 2022 Petrol Hybrid Automatic Gearbox",
-    "category": "Car Parts",
-    "brand": "Toyota",
-    "price": 1499,
-    "oldPrice": 1699,
-    "stock": 2,
-    "rating": 4.7,
-    "sku": "FRC-CAR-GBX-007",
-    "featured": false,
-    "images": [
-      "/images/car-007-1.webp",
-      "/images/car-007-2.webp",
-      "/images/car-007-3.webp",
-      "/images/car-007-4.webp"
-    ],
-    "shortDescription": "Replacement automatic gearbox for compatible 2022 RAV4 models.",
-    "description": "Automatic transmission gearbox intended for compatible 2022 Toyota RAV4 vehicles. Ideal for replacing a faulty, damaged or worn transmission and restoring smooth, dependable gear changes. Please confirm compatibility using the vehicle VIN, engine specification and gearbox part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Toyota",
-      "Vehicle": "RAV4",
-      "Model Year": "2022",
-      "Fuel Type": "Petrol Hybrid",
-      "Transmission": "Automatic",
-      "Gearbox Type": "e-CVT automatic (verify variant)",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and gearbox code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  
-  {
-    "id": "eng-006",
-    "name": "Mercedes-Benz ML 320 2021 3.0L V6 Diesel Engine (Complete)",
-    "category": "Engines",
-    "brand": "Mercedes-Benz",
-    "price": 2899,
-    "oldPrice": 3199,
-    "stock": 1,
-    "rating": 4.9,
-    "sku": "FRC-ENG-006",
-    "featured": true,
-    "images": [
-      "/images/eng-006-1.webp",
-      "/images/eng-006-2.webp",
-      "/images/eng-006-3.webp",
-      "/images/eng-006-4.webp"
-    ],
-    "shortDescription": "Replacement 3.0L V6 diesel engine for compatible 2021 ML 320 models.",
-    "description": "Complete 2021 Mercedes-Benz ML 320 3.0L V6 diesel engine, suitable for compatible models. Ideal for replacing a faulty, damaged or worn unit and restoring reliable performance. Please confirm compatibility using the vehicle VIN, engine code and part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Mercedes-Benz",
-      "Vehicle": "ML 320",
-      "Model Year": "2021",
-      "Fuel Type": "Diesel",
-      "Displacement": "3.0L V6",
-      "Cylinders": "6 (V6)",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and engine code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  {
-    "id": "eng-007",
-    "name": "Mercedes-Benz ML 320 2022 3.5L V6 Petrol Engine (Complete)",
-    "category": "Engines",
-    "brand": "Mercedes-Benz",
-    "price": 3099,
-    "oldPrice": null,
-    "stock": 1,
-    "rating": 4.7,
-    "sku": "FRC-ENG-007",
-    "featured": false,
-    "images": [
-      "/images/eng-007-1.webp",
-      "/images/eng-007-2.webp",
-      "/images/eng-007-3.webp",
-      "/images/eng-007-4.webp"
-    ],
-    "shortDescription": "Replacement 3.5L V6 petrol engine for compatible 2022 ML 320 models.",
-    "description": "Complete 2022 Mercedes-Benz ML 320 3.5L V6 petrol engine, suitable for compatible models. Ideal for replacing a faulty, damaged or worn unit and restoring reliable performance. Please confirm compatibility using the vehicle VIN, engine code and part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Mercedes-Benz",
-      "Vehicle": "ML 320",
-      "Model Year": "2022",
-      "Fuel Type": "Petrol",
-      "Displacement": "3.5L V6",
-      "Cylinders": "6 (V6)",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and engine code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
- 
-  {
-    "id": "car-010",
-    "name": "Mercedes-Benz ML 320 2022 Petrol Automatic Gearbox",
-    "category": "Car Parts",
-    "brand": "Mercedes-Benz",
-    "price": 1799,
-    "oldPrice": null,
-    "stock": 1,
-    "rating": 0,
-    "sku": "FRC-CAR-GBX-010",
-    "featured": false,
-    "images": [
-      "/images/car-010-1.webp",
-      "/images/car-010-2.webp",
-      "/images/car-010-3.webp",
-      "/images/car-010-4.webp"
-    ],
-    "shortDescription": "Replacement automatic gearbox for compatible 2022 ML 320 models.",
-    "description": "Automatic transmission gearbox intended for compatible 2022 Mercedes-Benz ML 320 vehicles. Ideal for replacing a faulty, damaged or worn transmission and restoring smooth, dependable gear changes. Please confirm compatibility using the vehicle VIN, engine specification and gearbox part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Mercedes-Benz",
-      "Vehicle": "ML 320",
-      "Model Year": "2022",
-      "Fuel Type": "Petrol",
-      "Transmission": "Automatic",
-      "Gearbox Type": "9G-Tronic automatic (verify variant)",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and gearbox code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  
-  {
-    "id": "eng-009",
-    "name": "Mercedes-Benz C200 2018 1.5L Mild-Hybrid Petrol Engine (Complete)",
-    "category": "Engines",
-    "brand": "Mercedes-Benz",
-    "price": 2099,
-    "oldPrice": null,
-    "stock": 2,
-    "rating": 4.4,
-    "sku": "FRC-ENG-009",
-    "featured": false,
-    "images": [
-      "/images/eng-009-1.webp",
-      "/images/eng-009-2.webp",
-      "/images/eng-009-3.webp",
-      "/images/eng-009-4.webp"
-    ],
-    "shortDescription": "Replacement 1.5L mild-hybrid petrol engine for compatible 2018 C200 models.",
-    "description": "Complete 2018 Mercedes-Benz C200 1.5L mild-hybrid petrol engine, suitable for compatible models. Ideal for replacing a faulty, damaged or worn unit and restoring reliable performance. Please confirm compatibility using the vehicle VIN, engine code and part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Mercedes-Benz",
-      "Vehicle": "C200",
-      "Model Year": "2018",
-      "Fuel Type": "Mild-Hybrid Petrol",
-      "Displacement": "1.5L",
-      "Cylinders": "4 inline",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and engine code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  {
-    "id": "car-011",
-    "name": "Mercedes-Benz C200 2016 Petrol Automatic Gearbox",
-    "category": "Car Parts",
-    "brand": "Mercedes-Benz",
-    "price": 1299,
-    "oldPrice": 1499,
-    "stock": 3,
-    "rating": 4.7,
-    "sku": "FRC-CAR-GBX-011",
-    "featured": false,
-    "images": [
-      "/images/car-011-1.webp",
-      "/images/car-011-2.webp",
-      "/images/car-011-3.webp",
-      "/images/car-011-4.webp"
-    ],
-    "shortDescription": "Replacement automatic gearbox for compatible 2016 C200 models.",
-    "description": "Automatic transmission gearbox intended for compatible 2016 Mercedes-Benz C200 vehicles. Ideal for replacing a faulty, damaged or worn transmission and restoring smooth, dependable gear changes. Please confirm compatibility using the vehicle VIN, engine specification and gearbox part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Mercedes-Benz",
-      "Vehicle": "C200",
-      "Model Year": "2016",
-      "Fuel Type": "Petrol",
-      "Transmission": "Automatic",
-      "Gearbox Type": "7G-Tronic automatic (verify variant)",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and gearbox code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  {
-    "id": "car-012",
-    "name": "Mercedes-Benz C200 2018 Mild-Hybrid Petrol Automatic Gearbox",
-    "category": "Car Parts",
-    "brand": "Mercedes-Benz",
-    "price": 1499,
-    "oldPrice": null,
-    "stock": 2,
-    "rating": 0,
-    "sku": "FRC-CAR-GBX-012",
-    "featured": false,
-    "images": [
-      "/images/car-012-1.webp",
-      "/images/car-012-2.webp",
-      "/images/car-012-3.webp",
-      "/images/car-012-4.webp"
-    ],
-    "shortDescription": "Replacement automatic gearbox for compatible 2018 C200 models.",
-    "description": "Automatic transmission gearbox intended for compatible 2018 Mercedes-Benz C200 vehicles. Ideal for replacing a faulty, damaged or worn transmission and restoring smooth, dependable gear changes. Please confirm compatibility using the vehicle VIN, engine specification and gearbox part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Mercedes-Benz",
-      "Vehicle": "C200",
-      "Model Year": "2018",
-      "Fuel Type": "Mild-Hybrid Petrol",
-      "Transmission": "Automatic",
-      "Gearbox Type": "9G-Tronic automatic (verify variant)",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and gearbox code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  {
-    "id": "eng-010",
-    "name": "Toyota Avensis 2010 2.0L D-4D Diesel Engine (Complete)",
-    "category": "Engines",
-    "brand": "Toyota",
-    "price": 1299,
-    "oldPrice": 1499,
-    "stock": 2,
-    "rating": 4.5,
-    "sku": "FRC-ENG-010",
-    "featured": false,
-    "images": [
-      "/images/eng-010-1.webp",
-      "/images/eng-010-2.webp",
-      "/images/eng-010-3.webp",
-      "/images/eng-010-4.webp"
-    ],
-    "shortDescription": "Replacement 2.0L D-4D diesel engine for compatible 2010 Avensis models.",
-    "description": "Complete 2010 Toyota Avensis 2.0L D-4D diesel engine, suitable for compatible models. Ideal for replacing a faulty, damaged or worn unit and restoring reliable performance. Please confirm compatibility using the vehicle VIN, engine code and part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Toyota",
-      "Vehicle": "Avensis",
-      "Model Year": "2010",
-      "Fuel Type": "Diesel",
-      "Displacement": "2.0L D-4D",
-      "Cylinders": "4 inline",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and engine code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  {
-    "id": "eng-011",
-    "name": "Toyota Avensis 2012 1.8L Petrol Engine (Complete)",
-    "category": "Engines",
-    "brand": "Toyota",
-    "price": 1099,
-    "oldPrice": null,
-    "stock": 3,
-    "rating": 4.3,
-    "sku": "FRC-ENG-011",
-    "featured": false,
-    "images": [
-      "/images/eng-011-1.webp",
-      "/images/eng-011-2.webp",
-      "/images/eng-011-3.webp",
-      "/images/eng-011-4.webp"
-    ],
-    "shortDescription": "Replacement 1.8L petrol engine for compatible 2012 Avensis models.",
-    "description": "Complete 2012 Toyota Avensis 1.8L petrol engine, suitable for compatible models. Ideal for replacing a faulty, damaged or worn unit and restoring reliable performance. Please confirm compatibility using the vehicle VIN, engine code and part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Toyota",
-      "Vehicle": "Avensis",
-      "Model Year": "2012",
-      "Fuel Type": "Petrol",
+      "Make": "Honda",
+      "Type": "Automatic (MXWA)",
       "Displacement": "1.8L",
-      "Cylinders": "4 inline",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and engine code verification",
-      "Warranty": "To be confirmed"
+      "Fitment": "Civic 2006-2011",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
     }
   },
   {
-    "id": "car-013",
-    "name": "Toyota Avensis 2010 Diesel Manual Gearbox",
-    "category": "Car Parts",
-    "brand": "Toyota",
-    "price": 699,
-    "oldPrice": 849,
-    "stock": 3,
-    "rating": 4.6,
-    "sku": "FRC-CAR-GBX-013",
-    "featured": true,
-    "images": [
-      "/images/car-013-1.webp",
-      "/images/car-013-2.webp",
-      "/images/car-013-3.webp",
-      "/images/car-013-4.webp"
-    ],
-    "shortDescription": "Replacement manual gearbox for compatible 2010 Avensis models.",
-    "description": "Manual transmission gearbox intended for compatible 2010 Toyota Avensis vehicles. Ideal for replacing a faulty, damaged or worn transmission and restoring smooth, dependable gear changes. Please confirm compatibility using the vehicle VIN, engine specification and gearbox part number before purchasing.",
-    "specs": {
-      "Manufacturer": "Toyota",
-      "Vehicle": "Avensis",
-      "Model Year": "2010",
-      "Fuel Type": "Diesel",
-      "Transmission": "Manual",
-      "Gearbox Type": "6-speed manual (verify variant)",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and gearbox code verification",
-      "Warranty": "To be confirmed"
-    }
-  },
-  {
-    "id": "car-014",
-    "name": "Toyota Avensis 2012 Petrol Automatic Gearbox",
-    "category": "Car Parts",
-    "brand": "Toyota",
-    "price": 999,
+    "id": "jdm-6850",
+    "name": "Used JDM K24A Honda Accord 2004-2007 2.4L VTEC Replacement MGTA Automatic Transmission",
+    "category": "Transmissions",
+    "brand": "Honda",
+    "price": 599,
     "oldPrice": null,
     "stock": 2,
     "rating": 0,
-    "sku": "FRC-CAR-GBX-014",
+    "sku": "JDM-6850",
     "featured": false,
     "images": [
-      "/images/car-014-1.webp",
-      "/images/car-014-2.webp",
-      "/images/car-014-3.webp",
-      "/images/car-014-4.webp"
+      "/images/jdm-6850.jpg"
     ],
-    "shortDescription": "Replacement automatic gearbox for compatible 2012 Avensis models.",
-    "description": "Automatic transmission gearbox intended for compatible 2012 Toyota Avensis vehicles. Ideal for replacing a faulty, damaged or worn transmission and restoring smooth, dependable gear changes. Please confirm compatibility using the vehicle VIN, engine specification and gearbox part number before purchasing.",
+    "shortDescription": "JDM 2.4L VTEC MGTA automatic transmission for the K24A Honda Accord (2004-2007).",
+    "description": "Used JDM Honda MGTA automatic transmission for the K24A 2.4L VTEC Accord (2004-2007).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
     "specs": {
-      "Manufacturer": "Toyota",
-      "Vehicle": "Avensis",
-      "Model Year": "2012",
-      "Fuel Type": "Petrol",
-      "Transmission": "Automatic",
-      "Gearbox Type": "Automatic (verify variant)",
-      "Condition": "Used - Reconditioned - verify condition",
-      "OEM Part Number": "To be confirmed",
-      "Compatibility": "Subject to VIN and gearbox code verification",
-      "Warranty": "To be confirmed"
+      "Make": "Honda",
+      "Type": "Automatic (MGTA)",
+      "Displacement": "2.4L VTEC (K24A)",
+      "Fitment": "Accord 2004-2007",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
     }
   },
-
-{
-  "id": "tool-001",
-  "name": "12-Piece Metric Combination Spanner Set 6–19mm",
-  "category": "Tools",
-  "brand": "Unbranded",
-  "price": 6,
-  "oldPrice": null,
-  "stock": 10,
-  "rating": 0,
-  "sku": "FRC-TOOL-SPN-001",
-  "featured": false,
-  "images": [
-    "/images/tool-001-1.webp"
-  ],
-  "shortDescription": "12-piece metric combination spanner set with open-ended and ring-ended heads, ideal for automotive repairs and workshop use.",
-  "description": "Premium-quality 12-piece metric combination spanner set, ideal for automotive repairs, mechanical maintenance and everyday workshop tasks. Each spanner features an open-ended head and a ring-ended head for versatile fastening and loosening applications. Designed for strength, durability and reliable performance, with a polished chrome finish for corrosion resistance. Supplied in a convenient storage roll for easy organisation and transportation. Suitable for professional mechanics, garages, DIY enthusiasts and home workshops.",
-  "specs": {
-    "Product Type": "Combination Spanner Set",
-    "Manufacturer": "Unbranded ",
-    "Number of Pieces": "12",
-    "Spanner Sizes": "6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 19mm",
-    "Material": "Chrome Vanadium Steel - To be confirmed",
-    "Finish": "Polished Chrome",
-    "Measurement System": "Metric",
-    "Head Type": "Open End and Ring End",
-    "Storage": "Fabric Tool Roll",
-    "Condition": "New",
-    "Suitable For": "Automotive Repairs, Mechanical Maintenance, Garage and Workshop Use",
-    "Warranty": "12 Months - Subject to Freco Limited Warranty Policy"
+  {
+    "id": "jdm-6826",
+    "name": "Used JDM Honda Civic VTEC R18A SXEA Automatic Transmission 2006-2011",
+    "category": "Transmissions",
+    "brand": "Honda",
+    "price": 399,
+    "oldPrice": null,
+    "stock": 3,
+    "rating": 0,
+    "sku": "JDM-6826",
+    "featured": false,
+    "images": [
+      "/images/jdm-6826.jpg"
+    ],
+    "shortDescription": "JDM R18A VTEC SXEA automatic transmission for the Honda Civic (2006-2011).",
+    "description": "Used JDM Honda SXEA automatic transmission for the R18A VTEC Civic (2006-2011).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Honda",
+      "Type": "Automatic (SXEA)",
+      "Displacement": "1.8L VTEC (R18A)",
+      "Fitment": "Civic 2006-2011",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8245",
+    "name": "Used JDM Replacement TR690GBDCA FA20DIT WRX CVT Transmission Swap for 2015-2021",
+    "category": "Transmissions",
+    "brand": "Subaru",
+    "price": 895,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-8245",
+    "featured": true,
+    "images": [
+      "/images/jdm-8245.jpg",
+      "/images/jdm-8245-2.jpg",
+      "/images/jdm-8245-3.jpg",
+      "/images/jdm-8245-4.jpg",
+      "/images/jdm-8245-5.jpg",
+      "/images/jdm-8245-6.jpg",
+      "/images/jdm-8245-7.jpg"
+    ],
+    "shortDescription": "JDM TR690GBDCA CVT transmission swap for the FA20DIT Subaru WRX (2015-2021).",
+    "description": "Used JDM Subaru TR690GBDCA CVT transmission, a swap for the FA20DIT WRX (2015-2021).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Type": "CVT (TR690GBDCA)",
+      "Engine match": "FA20DIT 2.0L",
+      "Fitment": "WRX 2015-2021",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8432",
+    "name": "Replacement WRX 2015-2021 TR690GBDCA CVT 2.0L FA20DIT Replacement Automatic JDM Transmission",
+    "category": "Transmissions",
+    "brand": "Subaru",
+    "price": 895,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-8432",
+    "featured": false,
+    "images": [
+      "/images/jdm-8432.jpg",
+      "/images/jdm-8432-2.jpg",
+      "/images/jdm-8432-3.jpg",
+      "/images/jdm-8432-4.jpg",
+      "/images/jdm-8432-5.jpg",
+      "/images/jdm-8432-6.jpg",
+      "/images/jdm-8432-7.jpg"
+    ],
+    "shortDescription": "JDM TR690GBDCA 2.0L FA20DIT CVT automatic transmission for the Subaru WRX (2015-2021).",
+    "description": "Used JDM Subaru TR690GBDCA CVT automatic transmission for the 2.0L FA20DIT WRX (2015-2021).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Type": "CVT (TR690GBDCA)",
+      "Engine match": "FA20DIT 2.0L",
+      "Fitment": "WRX 2015-2021",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8431",
+    "name": "Used JDM Subaru CVT FA20DIT WRX 2015+ TR690GBDCA Replacement Transmission with Rear Differential",
+    "category": "Transmissions",
+    "brand": "Subaru",
+    "price": 895,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "JDM-8431",
+    "featured": false,
+    "images": [
+      "/images/jdm-8431.jpg",
+      "/images/jdm-8431-2.jpg",
+      "/images/jdm-8431-3.jpg",
+      "/images/jdm-8431-4.jpg",
+      "/images/jdm-8431-5.jpg",
+      "/images/jdm-8431-6.jpg",
+      "/images/jdm-8431-7.jpg"
+    ],
+    "shortDescription": "JDM TR690GBDCA CVT transmission with rear differential for the FA20DIT Subaru WRX (2015+).",
+    "description": "Used JDM Subaru TR690GBDCA CVT transmission supplied with the matching rear differential for the FA20DIT WRX (2015+).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Type": "CVT (TR690GBDCA)",
+      "Engine match": "FA20DIT 2.0L",
+      "Includes": "Rear differential",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8421",
+    "name": "Used JDM CVT TR690GBDCA WRX 2015+ Automatic Replacement FA20DIT Transmission with Rear Differential",
+    "category": "Transmissions",
+    "brand": "Subaru",
+    "price": 895,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "JDM-8421",
+    "featured": false,
+    "images": [
+      "/images/jdm-8421.jpg",
+      "/images/jdm-8421-2.jpg",
+      "/images/jdm-8421-3.jpg",
+      "/images/jdm-8421-4.jpg",
+      "/images/jdm-8421-5.jpg",
+      "/images/jdm-8421-6.jpg",
+      "/images/jdm-8421-7.jpg"
+    ],
+    "shortDescription": "JDM TR690GBDCA CVT automatic transmission with rear differential for the FA20DIT Subaru WRX (2015+).",
+    "description": "Used JDM Subaru TR690GBDCA CVT automatic transmission with rear differential for the FA20DIT WRX (2015+).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Type": "CVT (TR690GBDCA)",
+      "Engine match": "FA20DIT 2.0L",
+      "Includes": "Rear differential",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8392",
+    "name": "JDM Subaru FA20DIT TR690GBDCA Replacement WRX 2015+ CVT Transmission with Matching Rear Differential",
+    "category": "Transmissions",
+    "brand": "Subaru",
+    "price": 895,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-8392",
+    "featured": false,
+    "images": [
+      "/images/jdm-8392.jpg",
+      "/images/jdm-8392-2.jpg",
+      "/images/jdm-8392-3.jpg",
+      "/images/jdm-8392-4.jpg",
+      "/images/jdm-8392-5.jpg",
+      "/images/jdm-8392-6.jpg",
+      "/images/jdm-8392-7.jpg"
+    ],
+    "shortDescription": "JDM TR690GBDCA CVT transmission with matching rear differential for the FA20DIT Subaru WRX (2015+).",
+    "description": "Used JDM Subaru TR690GBDCA CVT transmission with a matching rear differential for the FA20DIT WRX (2015+).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Type": "CVT (TR690GBDCA)",
+      "Engine match": "FA20DIT 2.0L",
+      "Includes": "Rear differential",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8451",
+    "name": "TR690JHBAA JDM Subaru 2009-2012 Legacy / Outback Replacement FB25 2.5L DOHC CVT Transmission with 3.7 Final Drive",
+    "category": "Transmissions",
+    "brand": "Subaru",
+    "price": 995,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "JDM-8451",
+    "featured": false,
+    "images": [
+      "/images/jdm-8451.jpg",
+      "/images/jdm-8451-2.jpg",
+      "/images/jdm-8451-3.jpg",
+      "/images/jdm-8451-4.jpg",
+      "/images/jdm-8451-5.jpg",
+      "/images/jdm-8451-6.jpg",
+      "/images/jdm-8451-7.jpg"
+    ],
+    "shortDescription": "JDM TR690JHBAA 2.5L FB25 CVT transmission with 3.7 final drive for the Legacy / Outback (2009-2012).",
+    "description": "Used JDM Subaru TR690JHBAA CVT transmission with 3.7 final drive for the FB25 2.5L DOHC Legacy / Outback (2009-2012).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Type": "CVT (TR690JHBAA)",
+      "Engine match": "FB25 2.5L DOHC",
+      "Final drive": "3.7",
+      "Fitment": "Legacy / Outback 2009-2012",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-9334",
+    "name": "TR580DHNAA JDM Subaru 2014-2018 Impreza XV, Forester CVT Transmission",
+    "category": "Transmissions",
+    "brand": "Subaru",
+    "price": 1295,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "JDM-9334",
+    "featured": true,
+    "images": [
+      "/images/jdm-9334.jpg",
+      "/images/jdm-9334-2.jpg",
+      "/images/jdm-9334-3.jpg",
+      "/images/jdm-9334-4.jpg",
+      "/images/jdm-9334-5.jpg",
+      "/images/jdm-9334-6.jpg",
+      "/images/jdm-9334-7.jpg"
+    ],
+    "shortDescription": "JDM TR580DHNAA CVT transmission for the Subaru Impreza XV and Forester (2014-2018).",
+    "description": "Used JDM Subaru TR580DHNAA CVT transmission for the Impreza XV and Forester (2014-2018).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Type": "CVT (TR580DHNAA)",
+      "Fitment": "Impreza XV, Forester 2014-2018",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-9142",
+    "name": "TR690JHBAA JDM Subaru 2009-2012 Legacy / Outback FB25 2.5L DOHC CVT Transmission with 3.7 Rear Diff",
+    "category": "Transmissions",
+    "brand": "Subaru",
+    "price": 995,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "JDM-9142",
+    "featured": false,
+    "images": [
+      "/images/jdm-9142.jpg",
+      "/images/jdm-9142-2.jpg",
+      "/images/jdm-9142-3.jpg",
+      "/images/jdm-9142-4.jpg",
+      "/images/jdm-9142-5.jpg",
+      "/images/jdm-9142-6.jpg",
+      "/images/jdm-9142-7.jpg"
+    ],
+    "shortDescription": "JDM TR690JHBAA 2.5L FB25 CVT transmission with 3.7 rear differential for the Legacy / Outback (2009-2012).",
+    "description": "Used JDM Subaru TR690JHBAA CVT transmission with 3.7 rear differential for the FB25 2.5L DOHC Legacy / Outback (2009-2012).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Subaru",
+      "Type": "CVT (TR690JHBAA)",
+      "Engine match": "FB25 2.5L DOHC",
+      "Rear diff": "3.7",
+      "Fitment": "Legacy / Outback 2009-2012",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8398",
+    "name": "Accord V6 M97A Replacement Automatic 3.5L J35A VCM Transmission",
+    "category": "Transmissions",
+    "brand": "Honda",
+    "price": 795,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-8398",
+    "featured": false,
+    "images": [
+      "/images/jdm-8398.jpg",
+      "/images/jdm-8398-2.jpg",
+      "/images/jdm-8398-3.jpg",
+      "/images/jdm-8398-4.jpg",
+      "/images/jdm-8398-5.jpg",
+      "/images/jdm-8398-6.jpg",
+      "/images/jdm-8398-7.jpg"
+    ],
+    "shortDescription": "JDM M97A automatic transmission for the J35A 3.5L V6 VCM Honda Accord.",
+    "description": "Used JDM Honda M97A automatic transmission for the J35A 3.5L V6 VCM Accord.\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Honda",
+      "Type": "Automatic (M97A)",
+      "Engine match": "J35A 3.5L V6 VCM",
+      "Fitment": "Accord V6",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8316",
+    "name": "Used JDM Honda MJAB Replacement V6 Automatic VCM Transmission for J35A",
+    "category": "Transmissions",
+    "brand": "Honda",
+    "price": 795,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-8316",
+    "featured": false,
+    "images": [
+      "/images/jdm-8316.jpg",
+      "/images/jdm-8316-2.jpg",
+      "/images/jdm-8316-3.jpg",
+      "/images/jdm-8316-4.jpg",
+      "/images/jdm-8316-5.jpg",
+      "/images/jdm-8316-6.jpg",
+      "/images/jdm-8316-7.jpg"
+    ],
+    "shortDescription": "JDM MJAB V6 automatic VCM transmission for the Honda J35A 3.5L V6.",
+    "description": "Used JDM Honda MJAB V6 automatic VCM transmission for the J35A 3.5L V6.\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Honda",
+      "Type": "Automatic (MJAB)",
+      "Engine match": "J35A 3.5L V6 VCM",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8314",
+    "name": "Used JDM Honda Accord 2004-2007 MGTA Automatic Replacement 2.4L VTEC Transmission",
+    "category": "Transmissions",
+    "brand": "Honda",
+    "price": 495,
+    "oldPrice": null,
+    "stock": 3,
+    "rating": 0,
+    "sku": "JDM-8314",
+    "featured": false,
+    "images": [
+      "/images/jdm-8314.jpg",
+      "/images/jdm-8314-2.jpg",
+      "/images/jdm-8314-3.jpg",
+      "/images/jdm-8314-4.jpg",
+      "/images/jdm-8314-5.jpg",
+      "/images/jdm-8314-6.jpg",
+      "/images/jdm-8314-7.jpg"
+    ],
+    "shortDescription": "JDM MGTA automatic transmission for the 2.4L VTEC Honda Accord (2004-2007).",
+    "description": "Used JDM Honda MGTA automatic transmission for the 2.4L VTEC Accord (2004-2007).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Honda",
+      "Type": "Automatic (MGTA)",
+      "Displacement": "2.4L VTEC",
+      "Fitment": "Accord 2004-2007",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-8864",
+    "name": "2010-2013 Acura MDX 3.7L J37A Automatic Transmission M8EA",
+    "category": "Transmissions",
+    "brand": "Acura",
+    "price": 995,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "JDM-8864",
+    "featured": false,
+    "images": [
+      "/images/jdm-8864.jpg",
+      "/images/jdm-8864-2.jpg",
+      "/images/jdm-8864-3.jpg",
+      "/images/jdm-8864-4.jpg",
+      "/images/jdm-8864-5.jpg",
+      "/images/jdm-8864-6.jpg",
+      "/images/jdm-8864-7.jpg"
+    ],
+    "shortDescription": "JDM M8EA automatic transmission for the J37A 3.7L Acura MDX (2010-2013).",
+    "description": "Used JDM Acura M8EA automatic transmission for the J37A 3.7L MDX (2010-2013).\nInspected and tested before dispatch. Confirm your VIN and transmission code with us before ordering.",
+    "specs": {
+      "Make": "Acura",
+      "Type": "Automatic (M8EA)",
+      "Engine match": "J37A 3.7L",
+      "Fitment": "MDX 2010-2013",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "asf-43478",
+    "name": "2003 2004 2005 2006 2007 2008 2.4L 2AZ Toyota RAV-4 Toyota Camry Motor",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1495,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "ASF-43478",
+    "featured": false,
+    "images": [
+      "/images/asf-43478.jpg",
+      "/images/asf-43478-2.jpg",
+      "/images/asf-43478-3.jpg",
+      "/images/asf-43478-4.jpg",
+      "/images/asf-43478-5.jpg",
+      "/images/asf-43478-6.jpg",
+      "/images/asf-43478-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: 2003 2004 2005 2006 2007 2008 2.4L 2AZ Toyota RAV-4 Toyota Camry Motor.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.4L"
+    }
+  },
+  {
+    "id": "jdm-8975",
+    "name": "2AZ-FE Used JDM 2.4L Toyota VVTi 2004-2008 Rav 4, Scion TC, Highlander, Camry 4-Cylinder Replacement Engine",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1495,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-8975",
+    "featured": false,
+    "images": [
+      "/images/jdm-8975.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: 2AZ-FE Used JDM 2.4L Toyota VVTi 2004-2008 Rav 4, Scion TC, Highlander, Camry 4-Cylinder Replacement Engine.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.4L"
+    }
+  },
+  {
+    "id": "jdm-8987",
+    "name": "DOHC Toyota VVTi 2AZ-FE 2.4L Replacement Highlander, Camry and 2008-2010 Scion Tc, Rav4 Engine",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1495,
+    "oldPrice": null,
+    "stock": 3,
+    "rating": 0,
+    "sku": "JDM-8987",
+    "featured": false,
+    "images": [
+      "/images/jdm-8987.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: DOHC Toyota VVTi 2AZ-FE 2.4L Replacement Highlander, Camry and 2008-2010 Scion Tc, Rav4 Engine.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.4L"
+    }
+  },
+  {
+    "id": "9905",
+    "name": "JDM 2000-2005 Toyota Celica GT-S 2ZZ-GE Engine 6 Speed Manual C60 Transmission",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 2995,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "9905",
+    "featured": false,
+    "images": [
+      "/images/9905.jpg",
+      "/images/9905-2.jpg",
+      "/images/9905-3.jpg",
+      "/images/9905-4.jpg",
+      "/images/9905-5.jpg",
+      "/images/9905-6.jpg",
+      "/images/9905-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: JDM 2000-2005 Toyota Celica GT-S 2ZZ-GE Engine 6 Speed Manual C60 Transmission.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "asf-34424",
+    "name": "JDM 2007-2011 Toyota Camry Motor Hybrid 2AZ-FXE 2.4L 4 Cyl Engine",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1645,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "ASF-34424",
+    "featured": false,
+    "images": [
+      "/images/asf-34424.jpg",
+      "/images/asf-34424-2.jpg",
+      "/images/asf-34424-3.jpg",
+      "/images/asf-34424-4.jpg",
+      "/images/asf-34424-5.jpg",
+      "/images/asf-34424-6.jpg",
+      "/images/asf-34424-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: JDM 2007-2011 Toyota Camry Motor Hybrid 2AZ-FXE 2.4L 4 Cyl Engine.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.4L"
+    }
+  },
+  {
+    "id": "asf-40879",
+    "name": "JDM 2022–2025 Toyota Corolla Cross 2.0L Hybrid M20A-FKS Dynamic Force Engine Motor",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1995,
+    "oldPrice": null,
+    "stock": 3,
+    "rating": 0,
+    "sku": "ASF-40879",
+    "featured": true,
+    "images": [
+      "/images/asf-40879.jpg",
+      "/images/asf-40879-2.jpg",
+      "/images/asf-40879-3.jpg",
+      "/images/asf-40879-4.jpg",
+      "/images/asf-40879-5.jpg",
+      "/images/asf-40879-6.jpg",
+      "/images/asf-40879-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: JDM 2022–2025 Toyota Corolla Cross 2.0L Hybrid M20A-FKS Dynamic Force Engine Motor.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.0L"
+    }
+  },
+  {
+    "id": "jdm-8813",
+    "name": "JDM Camry Toyota 2004-2008 Rav4, Highlander, 2AZ-FE Replacement VVT-i Motor",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1495,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "JDM-8813",
+    "featured": false,
+    "images": [
+      "/images/jdm-8813.jpg",
+      "/images/jdm-8813-2.jpg",
+      "/images/jdm-8813-3.jpg",
+      "/images/jdm-8813-4.jpg",
+      "/images/jdm-8813-5.jpg",
+      "/images/jdm-8813-6.jpg",
+      "/images/jdm-8813-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: JDM Camry Toyota 2004-2008 Rav4, Highlander, 2AZ-FE Replacement VVT-i Motor.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-9289",
+    "name": "JDM Lexus LS460 1UR V8 VVTi Engine only",
+    "category": "Engines",
+    "brand": "Lexus",
+    "price": 1450,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-9289",
+    "featured": false,
+    "images": [
+      "/images/jdm-9289.jpg",
+      "/images/jdm-9289-2.jpg",
+      "/images/jdm-9289-3.jpg",
+      "/images/jdm-9289-4.jpg",
+      "/images/jdm-9289-5.jpg",
+      "/images/jdm-9289-6.jpg",
+      "/images/jdm-9289-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Lexus engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: JDM Lexus LS460 1UR V8 VVTi Engine only.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Lexus",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-9412",
+    "name": "JDM Lexus LS460 4.6L 1UR V8 VVTi Engine 07-12",
+    "category": "Engines",
+    "brand": "Lexus",
+    "price": 1450,
+    "oldPrice": null,
+    "stock": 3,
+    "rating": 0,
+    "sku": "JDM-9412",
+    "featured": false,
+    "images": [
+      "/images/jdm-9412.jpg",
+      "/images/jdm-9412-2.jpg",
+      "/images/jdm-9412-3.jpg",
+      "/images/jdm-9412-4.jpg",
+      "/images/jdm-9412-5.jpg",
+      "/images/jdm-9412-6.jpg",
+      "/images/jdm-9412-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Lexus engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: JDM Lexus LS460 4.6L 1UR V8 VVTi Engine 07-12.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Lexus",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "4.6L"
+    }
+  },
+  {
+    "id": "st867-fab8299b1cb5a5",
+    "name": "JDM R154 5 Speed Manual Transmission BRAND NEW from FACTORY 0 MILES",
+    "category": "Transmissions",
+    "brand": "Toyota",
+    "price": 2850,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "ST867-FAB8299B1CB5A5",
+    "featured": false,
+    "images": [
+      "/images/st867-fab8299b1cb5a5.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota transmission — inspected and tested before dispatch.",
+    "description": "Used JDM import: JDM R154 5 Speed Manual Transmission BRAND NEW from FACTORY 0 MILES.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Transmission",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-9509",
+    "name": "JDM Toyota Altezza 3SGE Beams Vvti Engine + 6-Speed Manual w/Racing Clutch + ECU",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 3195,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-9509",
+    "featured": true,
+    "images": [
+      "/images/jdm-9509.jpg",
+      "/images/jdm-9509-2.jpg",
+      "/images/jdm-9509-3.jpg",
+      "/images/jdm-9509-4.jpg",
+      "/images/jdm-9509-5.jpg",
+      "/images/jdm-9509-6.jpg",
+      "/images/jdm-9509-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: JDM Toyota Altezza 3SGE Beams Vvti Engine + 6-Speed Manual w/Racing Clutch + ECU.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "jdm-9349",
+    "name": "JDM Toyota Camry 2az Hybrid 07-11 Engine",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1795,
+    "oldPrice": null,
+    "stock": 3,
+    "rating": 0,
+    "sku": "JDM-9349",
+    "featured": false,
+    "images": [
+      "/images/jdm-9349.jpg",
+      "/images/jdm-9349-2.jpg",
+      "/images/jdm-9349-3.jpg",
+      "/images/jdm-9349-4.jpg",
+      "/images/jdm-9349-5.jpg",
+      "/images/jdm-9349-6.jpg",
+      "/images/jdm-9349-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: JDM Toyota Camry 2az Hybrid 07-11 Engine.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "asf-41537",
+    "name": "JDM Toyota Prius / CT200H 1.8L Hybrid Engine 2ZR FXE 2010-2015",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 900,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "ASF-41537",
+    "featured": false,
+    "images": [
+      "/images/asf-41537.jpg",
+      "/images/asf-41537-2.jpg",
+      "/images/asf-41537-3.jpg",
+      "/images/asf-41537-4.jpg",
+      "/images/asf-41537-5.jpg",
+      "/images/asf-41537-6.jpg",
+      "/images/asf-41537-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: JDM Toyota Prius / CT200H 1.8L Hybrid Engine 2ZR FXE 2010-2015.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "1.8L"
+    }
+  },
+  {
+    "id": "1209551",
+    "name": "Replacement JDM Toyota Corolla, Matrix, Pontiac Vibe 2000-2008 1ZZ-FE VVTi MRS 1.8L Engine Swap",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1495,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "1209551",
+    "featured": false,
+    "images": [
+      "/images/1209551.jpg",
+      "/images/1209551-2.jpg",
+      "/images/1209551-3.jpg",
+      "/images/1209551-4.jpg",
+      "/images/1209551-5.jpg",
+      "/images/1209551-6.jpg",
+      "/images/1209551-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Replacement JDM Toyota Corolla, Matrix, Pontiac Vibe 2000-2008 1ZZ-FE VVTi MRS 1.8L Engine Swap.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "1.8L"
+    }
+  },
+  {
+    "id": "jdm-9876",
+    "name": "Suzuki Every DA64V Engine with Automatic Transmission",
+    "category": "Engines",
+    "brand": "Suzuki",
+    "price": 1995,
+    "oldPrice": null,
+    "stock": 3,
+    "rating": 0,
+    "sku": "JDM-9876",
+    "featured": false,
+    "images": [
+      "/images/jdm-9876.jpg",
+      "/images/jdm-9876-2.jpg",
+      "/images/jdm-9876-3.jpg",
+      "/images/jdm-9876-4.jpg",
+      "/images/jdm-9876-5.jpg",
+      "/images/jdm-9876-6.jpg",
+      "/images/jdm-9876-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Suzuki engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Suzuki Every DA64V Engine with Automatic Transmission.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Suzuki",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "asf-37183",
+    "name": "Toyota 2.4L 2AZ-FE VVTi Camry 2002-2009 Engine",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1495,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "ASF-37183",
+    "featured": false,
+    "images": [
+      "/images/asf-37183.jpg",
+      "/images/asf-37183-2.jpg",
+      "/images/asf-37183-3.jpg",
+      "/images/asf-37183-4.jpg",
+      "/images/asf-37183-5.jpg",
+      "/images/asf-37183-6.jpg",
+      "/images/asf-37183-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Toyota 2.4L 2AZ-FE VVTi Camry 2002-2009 Engine.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.4L"
+    }
+  },
+  {
+    "id": "asf-41160",
+    "name": "Toyota 3RZ FE 2.7 L Engine Toyota Tacoma 4×4 1995-1996 T100 4Runner Motor",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 2995,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "ASF-41160",
+    "featured": false,
+    "images": [
+      "/images/asf-41160.jpg",
+      "/images/asf-41160-2.jpg",
+      "/images/asf-41160-3.jpg",
+      "/images/asf-41160-4.jpg",
+      "/images/asf-41160-5.jpg",
+      "/images/asf-41160-6.jpg",
+      "/images/asf-41160-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Toyota 3RZ FE 2.7 L Engine Toyota Tacoma 4×4 1995-1996 T100 4Runner Motor.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.7L"
+    }
+  },
+  {
+    "id": "9909",
+    "name": "Toyota Camry 2002-2009, Toyota RAV4 2004-2008, Toyota Scion XB 2008-2013 2AZ 2.4L Engines",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1495,
+    "oldPrice": null,
+    "stock": 3,
+    "rating": 0,
+    "sku": "9909",
+    "featured": false,
+    "images": [
+      "/images/9909.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Toyota Camry 2002-2009, Toyota RAV4 2004-2008, Toyota Scion XB 2008-2013 2AZ 2.4L Engines.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.4L"
+    }
+  },
+  {
+    "id": "jdm-9293",
+    "name": "Toyota Matrix, Corolla, Celica, Pontiac Vibe 1ZZ-FE JDM 1.8L MRS VVTi 2000-2008 Engine",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1495,
+    "oldPrice": null,
+    "stock": 1,
+    "rating": 0,
+    "sku": "JDM-9293",
+    "featured": false,
+    "images": [
+      "/images/jdm-9293.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Toyota Matrix, Corolla, Celica, Pontiac Vibe 1ZZ-FE JDM 1.8L MRS VVTi 2000-2008 Engine.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "1.8L"
+    }
+  },
+  {
+    "id": "jdm-9437",
+    "name": "Toyota Matrix, Corolla, Celica, Pontiac Vibe 1ZZ-FE JDM 1.8L MRS VVTi 2000-2009 Engine",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1495,
+    "oldPrice": null,
+    "stock": 2,
+    "rating": 0,
+    "sku": "JDM-9437",
+    "featured": false,
+    "images": [
+      "/images/jdm-9437.jpg",
+      "/images/jdm-9437-2.jpg",
+      "/images/jdm-9437-3.jpg",
+      "/images/jdm-9437-4.jpg",
+      "/images/jdm-9437-5.jpg",
+      "/images/jdm-9437-6.jpg",
+      "/images/jdm-9437-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Toyota Matrix, Corolla, Celica, Pontiac Vibe 1ZZ-FE JDM 1.8L MRS VVTi 2000-2009 Engine.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "1.8L"
+    }
+  },
+  {
+    "id": "asf-35068",
+    "name": "Toyota Scion XB Engine 2008 2009 2010 2011 2012 2013 2014 2015 4CYLINDERS 2.4L JDM 2AZ-FE 2GEN Motor",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1495,
+    "oldPrice": null,
+    "stock": 3,
+    "rating": 0,
+    "sku": "ASF-35068",
+    "featured": false,
+    "images": [
+      "/images/asf-35068.jpg",
+      "/images/asf-35068-2.jpg",
+      "/images/asf-35068-3.jpg",
+      "/images/asf-35068-4.jpg",
+      "/images/asf-35068-5.jpg",
+      "/images/asf-35068-6.jpg",
+      "/images/asf-35068-7.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Toyota Scion XB Engine 2008 2009 2010 2011 2012 2013 2014 2015 4CYLINDERS 2.4L JDM 2AZ-FE 2GEN Motor.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.4L"
+    }
+  },
+  {
+    "id": "st867-9ae94c9ce05ba2",
+    "name": "Used 1981-1995 Toyota Pickup 22RE 2.4L 22R-E 4-Cylinder JDM Engine",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 1610.75,
+    "oldPrice": 1895,
+    "stock": 1,
+    "rating": 0,
+    "sku": "ST867-9AE94C9CE05BA2",
+    "featured": false,
+    "images": [
+      "/images/st867-9ae94c9ce05ba2.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Used 1981-1995 Toyota Pickup 22RE 2.4L 22R-E 4-Cylinder JDM Engine.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.4L"
+    }
+  },
+  {
+    "id": "st867-328a4e79f9dacc",
+    "name": "Used 1989-1993 Toyota Celica GT4 4WD 3SGTE Celica JDM Engine and Manual Transmission",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 2889.15,
+    "oldPrice": 3399,
+    "stock": 2,
+    "rating": 0,
+    "sku": "ST867-328A4E79F9DACC",
+    "featured": true,
+    "images": [
+      "/images/st867-328a4e79f9dacc.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Used 1989-1993 Toyota Celica GT4 4WD 3SGTE Celica JDM Engine and Manual Transmission.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited"
+    }
+  },
+  {
+    "id": "st867-80d3c740befba9",
+    "name": "Used 1997-2004 Toyota 4Runner 4cyl 2.7L 3RZ-2GEN JDM Engine",
+    "category": "Engines",
+    "brand": "Toyota",
+    "price": 2549.15,
+    "oldPrice": 2999,
+    "stock": 3,
+    "rating": 0,
+    "sku": "ST867-80D3C740BEFBA9",
+    "featured": false,
+    "images": [
+      "/images/st867-80d3c740befba9.jpg"
+    ],
+    "shortDescription": "Imported JDM Toyota engine — inspected and tested before dispatch.",
+    "description": "Used JDM import: Used 1997-2004 Toyota 4Runner 4cyl 2.7L 3RZ-2GEN JDM Engine.\nInspected and tested before dispatch. Confirm your VIN, engine code and fitment with us before ordering.",
+    "specs": {
+      "Make": "Toyota",
+      "Type": "Engine",
+      "Condition": "Used JDM import",
+      "Warranty": "90-day limited",
+      "Displacement": "2.7L"
+    }
   }
-}
-
 ]

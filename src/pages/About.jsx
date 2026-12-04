@@ -6,35 +6,37 @@ export default function About() {
     <div className="container section">
       <h1 className="page-title">About Freco Limited</h1>
       <p className="page-subtitle">
-        A UK supplier of quality car engines, gearboxes, engine parts and alloy
-        wheels — tested, warranted and delivered across the country.
+        A UK importer of quality JDM engines and transmissions — inspected,
+        tested, warranted and delivered across the country.
       </p>
 
       <div className="legal panel">
         <h2>Who we are</h2>
         <p>
-          Freco Limited is a UK-registered motor-parts business supplying
-          reconditioned and tested car engines, gearboxes, genuine replacement
-          parts and premium alloy wheels to drivers, garages and trade
-          customers. Whether you’re repairing a daily runabout or sourcing parts
-          for a workshop, our aim is to make quality parts easy to find, fairly
-          priced and quick to deliver.
+          Freco Limited is a UK-registered motor business importing and
+          supplying used JDM engines and transmissions to drivers, garages and
+          trade customers. Whether you’re replacing a tired engine or sourcing a
+          transmission swap, our aim is to make quality imported units easy to
+          find, fairly priced and quick to deliver.
         </p>
 
         <h2>What we sell</h2>
         <ul>
           <li>
-            <strong>Engines</strong> — complete reconditioned and tested units.
+            <strong>JDM engines</strong> — imported, inspected and tested units
+            from Subaru, Honda, Toyota, Nissan and more.
           </li>
           <li>
-            <strong>Gearboxes</strong> — manual and automatic transmissions.
+            <strong>Transmissions</strong> — automatic, CVT and manual units,
+            with matching differentials where listed.
           </li>
           <li>
-            <strong>Engine &amp; car parts</strong> — turbos, pistons, timing
-            kits, clutches, brakes, filters, lighting and more.
+            <strong>Engine &amp; transmission swaps</strong> — complete packages
+            for popular JDM applications.
           </li>
           <li>
-            <strong>Alloy wheels</strong> — premium 17"–19" wheel sets.
+            <strong>Fitment support</strong> — we confirm the match to your
+            vehicle before you order.
           </li>
         </ul>
 

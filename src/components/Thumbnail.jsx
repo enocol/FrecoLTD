@@ -8,7 +8,8 @@ import { getProductImages } from '../utils/images.js'
 // to a dependency-free themed SVG so the catalogue always looks complete.
 
 const THEMES = {
-  Engines: { bg: '#1f2a37', accent: '#ef4444' },
+  Engines: { bg: '#2a2016', accent: '#f3ae42' },
+  Transmissions: { bg: '#15232e', accent: '#60a5fa' },
   'Engine Parts': { bg: '#243244', accent: '#f59e0b' },
   'Alloy Wheels': { bg: '#2a2f3a', accent: '#60a5fa' },
   'Car Parts': { bg: '#213042', accent: '#34d399' },

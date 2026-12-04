@@ -1,9 +1,9 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import products from '../data/products.json'
 import ProductCard from '../components/ProductCard.jsx'
 
-const CATEGORIES = ['All', 'Engines', 'Engine Parts', 'Alloy Wheels', 'Car Parts']
+const CATEGORIES = ['All', 'Engines', 'Transmissions']
 
 const SORTS = {
   featured: 'Featured',
@@ -15,8 +15,13 @@ const SORTS = {
 export default function Shop() {
   const [searchParams, setSearchParams] = useSearchParams()
   const activeCategory = searchParams.get('category') || 'All'
-  const [query, setQuery] = useState('')
+  const [query, setQuery] = useState(searchParams.get('q') || '')
   const [sort, setSort] = useState('featured')
+
+  // Keep the search box in sync when arriving via a ?q= link (navbar / hero).
+  useEffect(() => {
+    setQuery(searchParams.get('q') || '')
+  }, [searchParams])
 
   const setCategory = (category) => {
     if (category === 'All') {

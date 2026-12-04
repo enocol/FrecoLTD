@@ -18,21 +18,21 @@ const template = readFileSync(join(distDir, 'index.html'), 'utf8')
 const ROUTES = [
   {
     path: '/',
-    title: 'Freco Limited — Engines, Gearboxes, Parts & Alloy Wheels',
+    title: 'Freco Limited — Imported JDM Engines & Transmissions',
     description:
-      'Hand-tested car engines, gearboxes, genuine replacement parts and premium alloy wheels, shipped across the UK with a warranty on every order.',
+      'Imported JDM engines and transmissions, inspected and tested, shipped across the UK with a 90-day warranty. Confirm fitment by VIN before you order.',
   },
   {
     path: '/shop',
-    title: 'Shop — Engines, Gearboxes, Parts & Alloy Wheels | Freco Limited',
+    title: 'Shop JDM Engines & Transmissions | Freco Limited',
     description:
-      'Browse car engines, gearboxes, engine parts, car parts and alloy wheels from Freco Limited. Quality-tested stock with UK delivery.',
+      'Browse imported JDM engines and automatic, CVT and manual transmissions from Freco Limited. Quality-checked stock with UK delivery.',
   },
   {
     path: '/about',
     title: 'About Us | Freco Limited',
     description:
-      'Freco Limited is a UK supplier of tested car engines, gearboxes, parts and alloy wheels — with a warranty on every order, nationwide delivery and in-person collection.',
+      'Freco Limited imports and supplies JDM engines and transmissions across the UK, with fitment checks, a 90-day warranty and nationwide delivery.',
   },
   {
     path: '/contact',

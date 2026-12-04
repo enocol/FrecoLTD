@@ -26,35 +26,43 @@ export default function ProductCard({ product }) {
       <Link to={`/product/${product.id}`} className="card__media">
         <Thumbnail product={product} className="card__image" />
         {onSale && <span className="badge badge--sale">Sale</span>}
-        {product.stock > 0 && product.stock <= 5 && (
-          <span className="badge badge--low">Only {product.stock} left</span>
-        )}
       </Link>
 
       <div className="card__body">
-        <span className="card__category">{product.category}</span>
+        <span className="card__sku">SKU {product.sku}</span>
         <h3 className="card__title">
           <Link to={`/product/${product.id}`}>{product.name}</Link>
         </h3>
-        <div className="card__meta">
-          <StarRating rating={product.rating} />
-          <span className="card__brand">{product.brand}</span>
+
+        <div className="card__rating">
+          <StarRating rating={product.rating || 0} showValue={false} />
+          <span>
+            {product.rating > 0 ? product.rating.toFixed(1) : 'No reviews yet'}
+          </span>
         </div>
 
-        <div className="card__footer">
-          <div className="price">
-            <span className="price__now">{formatPrice(product.price)}</span>
-            {onSale && (
-              <span className="price__old">{formatPrice(product.oldPrice)}</span>
-            )}
-          </div>
+        <span className={`card__stock ${outOfStock ? 'card__stock--out' : ''}`}>
+          {outOfStock ? 'Out of stock' : 'In stock'}
+        </span>
+
+        <div className="price">
+          <span className="price__now">{formatPrice(product.price)}</span>
+          {onSale && (
+            <span className="price__old">{formatPrice(product.oldPrice)}</span>
+          )}
+        </div>
+
+        <div className="card__actions">
           <button
-            className="btn btn--primary btn--sm"
+            className="btn btn--dark"
             onClick={handleAdd}
             disabled={outOfStock}
           >
-            {outOfStock ? 'Sold out' : 'Add'}
+            {outOfStock ? 'Sold out' : 'Add to cart'}
           </button>
+          <Link to={`/product/${product.id}`} className="btn btn--soft">
+            View
+          </Link>
         </div>
       </div>
     </article>
