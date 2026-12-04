@@ -2911,3 +2911,36 @@ textarea.input {
   padding: 0 4px;
   color: var(--muted);
 }
+
+/* ---- product image hover-zoom ---- */
+.gallery__main .detail__image {
+  transition: transform 0.1s ease;
+  transform-origin: var(--zx, 50%) var(--zy, 50%);
+}
+.gallery__zoom-hint {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  font-size: 0.95rem;
+  pointer-events: none;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  transition: opacity 0.15s ease;
+}
+@media (hover: hover) {
+  .gallery__main.is-zoomable {
+    cursor: zoom-in;
+  }
+  .gallery__main.is-zooming .detail__image {
+    transform: scale(2.3);
+  }
+  .gallery__main.is-zooming .gallery__zoom-hint {
+    opacity: 0;
+  }
+}
