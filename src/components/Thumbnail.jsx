@@ -10,6 +10,7 @@ import { getProductImages } from '../utils/images.js'
 const THEMES = {
   Engines: { bg: '#2a2016', accent: '#f3ae42' },
   Transmissions: { bg: '#15232e', accent: '#60a5fa' },
+  Parts: { bg: '#21172a', accent: '#c084fc' },
   'Engine Parts': { bg: '#243244', accent: '#f59e0b' },
   'Alloy Wheels': { bg: '#2a2f3a', accent: '#60a5fa' },
   'Car Parts': { bg: '#213042', accent: '#34d399' },

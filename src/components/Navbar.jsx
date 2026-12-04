@@ -14,10 +14,13 @@ const makesFor = (category) => {
   }
   return makes.sort((a, b) => b.count - a.count)
 }
-const ENGINE_MAKES = makesFor('Engines')
-const TRANS_MAKES = makesFor('Transmissions')
-const ENGINE_COUNT = products.filter((p) => p.category === 'Engines').length
-const TRANS_COUNT = products.filter((p) => p.category === 'Transmissions').length
+const CAT_COLUMNS = ['Engines', 'Transmissions', 'Parts']
+  .map((cat) => ({
+    cat,
+    count: products.filter((p) => p.category === cat).length,
+    makes: makesFor(cat).slice(0, 8),
+  }))
+  .filter((c) => c.count > 0)
 
 export default function Navbar() {
   const { totalItems } = useCart()
@@ -40,7 +43,7 @@ export default function Navbar() {
   }
 
   const makeLink = (category, brand) =>
-    `/shop?category=${encodeURIComponent(category)}&q=${encodeURIComponent(brand)}`
+    `/shop?category=${encodeURIComponent(category)}&make=${encodeURIComponent(brand)}`
 
   return (
     <>
@@ -100,30 +103,21 @@ export default function Navbar() {
 
               <div className="megamenu" role="menu" aria-label="Shop">
                 <div className="megamenu__cols">
-                  <div className="megamenu__col">
-                    <Link to="/shop?category=Engines" className="megamenu__head">
-                      Engines <span>{ENGINE_COUNT}</span>
-                    </Link>
-                    {ENGINE_MAKES.map((m) => (
-                      <Link key={m.brand} to={makeLink('Engines', m.brand)}>
-                        {m.brand} engines <span>{m.count}</span>
+                  {CAT_COLUMNS.map((c) => (
+                    <div className="megamenu__col" key={c.cat}>
+                      <Link
+                        to={`/shop?category=${encodeURIComponent(c.cat)}`}
+                        className="megamenu__head"
+                      >
+                        {c.cat} <span>{c.count}</span>
                       </Link>
-                    ))}
-                  </div>
-
-                  <div className="megamenu__col">
-                    <Link
-                      to="/shop?category=Transmissions"
-                      className="megamenu__head"
-                    >
-                      Transmissions <span>{TRANS_COUNT}</span>
-                    </Link>
-                    {TRANS_MAKES.map((m) => (
-                      <Link key={m.brand} to={makeLink('Transmissions', m.brand)}>
-                        {m.brand} transmissions <span>{m.count}</span>
-                      </Link>
-                    ))}
-                  </div>
+                      {c.makes.map((m) => (
+                        <Link key={m.brand} to={makeLink(c.cat, m.brand)}>
+                          {m.brand} {c.cat.toLowerCase()} <span>{m.count}</span>
+                        </Link>
+                      ))}
+                    </div>
+                  ))}
 
                   <div className="megamenu__promo">
                     <p className="megamenu__kicker">Before you order</p>
@@ -226,6 +220,13 @@ export default function Navbar() {
               onClick={() => setOpen(false)}
             >
               Transmissions
+            </NavLink>
+            <NavLink
+              to="/shop?category=Parts"
+              className="navbar__mobile-link navbar__mobile-link--sub"
+              onClick={() => setOpen(false)}
+            >
+              Parts
             </NavLink>
             <NavLink to="/about" className="navbar__mobile-link" onClick={() => setOpen(false)}>
               About

@@ -22,18 +22,18 @@ const CATEGORY_CARDS = [
     count: countBy((p) => p.category === 'Transmissions'),
   },
   {
-    kicker: 'By make',
-    name: 'Subaru',
-    to: '/shop?q=Subaru',
-    className: 'catcard catcard--subaru',
-    count: countBy((p) => p.brand === 'Subaru'),
+    kicker: 'Shop',
+    name: 'Parts',
+    to: '/shop?category=Parts',
+    className: 'catcard catcard--parts',
+    count: countBy((p) => p.category === 'Parts'),
   },
   {
     kicker: 'By make',
-    name: 'Honda',
-    to: '/shop?q=Honda',
-    className: 'catcard catcard--honda',
-    count: countBy((p) => p.brand === 'Honda'),
+    name: 'Nissan',
+    to: '/shop?make=Nissan',
+    className: 'catcard catcard--nissan',
+    count: countBy((p) => p.brand === 'Nissan'),
   },
 ]
 

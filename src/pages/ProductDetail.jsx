@@ -2,11 +2,15 @@ import { useState } from 'react'
 import { Link, useParams, useNavigate } from 'react-router-dom'
 import products from '../data/products.json'
 import ProductGallery from '../components/ProductGallery.jsx'
-import StarRating from '../components/StarRating.jsx'
 import ProductCard from '../components/ProductCard.jsx'
 import { useCart } from '../context/CartContext.jsx'
 import { useToast } from '../context/ToastContext.jsx'
-import { formatPrice } from '../utils/format.js'
+import {
+  formatPrice,
+  FREE_DELIVERY_THRESHOLD,
+  DELIVERY_FEE,
+  BUSINESS,
+} from '../utils/format.js'
 
 export default function ProductDetail() {
   const { id } = useParams()
@@ -15,6 +19,7 @@ export default function ProductDetail() {
   const { showToast } = useToast()
   const [quantity, setQuantity] = useState(1)
   const [added, setAdded] = useState(false)
+  const [tab, setTab] = useState('details')
 
   const product = products.find((p) => p.id === id)
 
@@ -34,14 +39,17 @@ export default function ProductDetail() {
   const outOfStock = product.stock <= 0
   const related = products
     .filter((p) => p.category === product.category && p.id !== product.id)
-    .slice(0, 3)
+    .slice(0, 4)
+  const descParagraphs = String(product.description || product.shortDescription || '')
+    .split('\n')
+    .map((s) => s.trim())
+    .filter(Boolean)
 
   const handleAdd = () => {
     addToCart(product, quantity)
     showToast({
       title: 'Added to basket',
-      description:
-        quantity > 1 ? `${quantity} × ${product.name}` : product.name,
+      description: quantity > 1 ? `${quantity} × ${product.name}` : product.name,
       actionLabel: 'View basket →',
       actionTo: '/cart',
     })
@@ -65,13 +73,13 @@ export default function ProductDetail() {
         <ProductGallery product={product} onSale={onSale} />
 
         <div className="detail__info">
-          <span className="card__category">{product.category}</span>
           <h1 className="detail__title">{product.name}</h1>
 
-          <div className="detail__meta">
-            <StarRating rating={product.rating} />
-            <span className="card__brand">by {product.brand}</span>
-            <span className="detail__sku">SKU: {product.sku}</span>
+          <div className="detail__badges">
+            <span className="pill pill--sku">SKU {product.sku}</span>
+            <span className={`pill ${outOfStock ? 'pill--out' : 'pill--in'}`}>
+              {outOfStock ? 'Out of stock' : 'In stock'}
+            </span>
           </div>
 
           <div className="price price--lg">
@@ -81,15 +89,13 @@ export default function ProductDetail() {
             )}
           </div>
 
-          <p className="detail__desc">{product.description}</p>
+          {product.shortDescription && (
+            <p className="detail__desc">{product.shortDescription}</p>
+          )}
 
-          <p className={`stock ${outOfStock ? 'stock--out' : 'stock--in'}`}>
-            {outOfStock
-              ? 'Out of stock'
-              : product.stock <= 5
-                ? `In stock — only ${product.stock} left`
-                : 'In stock'}
-          </p>
+          {!outOfStock && product.stock <= 5 && (
+            <p className="detail__lowstock">Only {product.stock} left in stock</p>
+          )}
 
           <div className="detail__buy">
             <label className="qty">
@@ -109,43 +115,144 @@ export default function ProductDetail() {
                 )}
               </select>
             </label>
-
             <button
-              className="btn btn--primary btn--lg"
+              className="btn btn--primary btn--lg detail__add"
               onClick={handleAdd}
               disabled={outOfStock}
             >
-              {added ? '✓ Added to basket' : 'Add to basket'}
+              {added ? '✓ Added to basket' : outOfStock ? 'Out of stock' : 'Add to basket'}
             </button>
+          </div>
+
+          {!outOfStock && (
             <button
-              className="btn btn--ghost btn--lg"
+              className="btn btn--soft btn--lg btn--block detail__buynow"
               onClick={() => {
                 addToCart(product, quantity)
                 navigate('/cart')
               }}
-              disabled={outOfStock}
             >
               Buy now
             </button>
+          )}
+
+          <div className="secure-box">
+            <span className="secure-box__head">🔒 Secure checkout · We accept</span>
+            <span className="pay-cards">
+              <span className="pay-card">VISA</span>
+              <span className="pay-card">Mastercard</span>
+              <span className="pay-card">Amex</span>
+            </span>
           </div>
 
-          <div className="specs">
-            <h2 className="specs__title">Specification</h2>
+          <div className="fitment-box">
+            <h3 className="fitment-box__title">⚙️ Confirm fitment before ordering</h3>
+            <p>
+              JDM and UK-market configurations can differ in ECU, wiring, sensors
+              and mounts. Compare the code stamped on your original unit before
+              ordering.
+            </p>
+            <Link to="/contact" className="fitment-box__link">
+              Send us your VIN for a fitment check →
+            </Link>
+          </div>
+
+          <div className="ship-note">
+            🚚 Free UK delivery on orders over {formatPrice(FREE_DELIVERY_THRESHOLD)}{' '}
+            — otherwise a flat {formatPrice(DELIVERY_FEE)}.{' '}
+            <Link to="/delivery">Shipping policy</Link>.
+          </div>
+          <div className="ship-note">
+            ↩️ Returns accepted within {BUSINESS.returnsWindowDays} days, and a
+            90-day warranty on every engine and transmission.{' '}
+            <Link to="/returns">Returns policy</Link>.
+          </div>
+        </div>
+      </div>
+
+      <div className="ptabs">
+        <div className="ptabs__nav" role="tablist" aria-label="Product information">
+          {[
+            ['details', 'Details'],
+            ['specs', 'Specification'],
+            ['shipping', 'Shipping & returns'],
+            ['fitment', 'Fitment'],
+          ].map(([key, label]) => (
+            <button
+              key={key}
+              type="button"
+              role="tab"
+              aria-selected={tab === key}
+              className={`ptabs__tab ${tab === key ? 'is-active' : ''}`}
+              onClick={() => setTab(key)}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+
+        <div className="ptabs__panel">
+          {tab === 'details' && (
+            <div className="legal">
+              {descParagraphs.length > 0 ? (
+                descParagraphs.map((t, i) => <p key={i}>{t}</p>)
+              ) : (
+                <p>{product.name}.</p>
+              )}
+            </div>
+          )}
+
+          {tab === 'specs' && (
             <dl className="specs__list">
-              {Object.entries(product.specs).map(([key, value]) => (
+              {Object.entries(product.specs || {}).map(([key, value]) => (
                 <div key={key} className="specs__row">
                   <dt>{key}</dt>
                   <dd>{value}</dd>
                 </div>
               ))}
             </dl>
-          </div>
+          )}
+
+          {tab === 'shipping' && (
+            <div className="legal">
+              <p>
+                We deliver across mainland UK. Delivery is{' '}
+                <strong>free on orders over {formatPrice(FREE_DELIVERY_THRESHOLD)}</strong>,
+                otherwise a flat {formatPrice(DELIVERY_FEE)} per order. You can also
+                collect in person — see our{' '}
+                <Link to="/delivery">Shipping &amp; delivery</Link> policy.
+              </p>
+              <p>
+                Returns are accepted within{' '}
+                <strong>{BUSINESS.returnsWindowDays} days</strong> of delivery. Every
+                engine and transmission carries a <strong>90-day warranty</strong>.
+                See our <Link to="/returns">Returns &amp; refunds</Link> and{' '}
+                <Link to="/warranty">Warranty</Link> policies.
+              </p>
+            </div>
+          )}
+
+          {tab === 'fitment' && (
+            <div className="legal">
+              <p>
+                JDM and UK-market configurations can differ in ECU, wiring, sensors,
+                mounts and final-drive ratios. Before ordering, compare the code
+                stamped on your original engine or transmission with this unit.
+              </p>
+              <p>
+                Send us your 17-character VIN and the original unit code and we’ll
+                confirm the match with you before you order.{' '}
+                <Link to="/contact">Ask about fitment</Link> or call{' '}
+                <a href={BUSINESS.phoneHref}>{BUSINESS.phone}</a>.
+              </p>
+            </div>
+          )}
         </div>
       </div>
 
       {related.length > 0 && (
         <section className="section">
-          <h2 className="section__title">You might also like</h2>
+          <h2 className="section__title">Related products</h2>
           <div className="product-grid">
             {related.map((p) => (
               <ProductCard key={p.id} product={p} />
